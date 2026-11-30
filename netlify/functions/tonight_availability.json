@@ -206,11 +206,11 @@
   },
   "cafe kestrel": {
     "tier": "open",
-    "dinner_slots": 38,
+    "dinner_slots": 28,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "lysée": {
@@ -318,11 +318,11 @@
   },
   "penny": {
     "tier": "open",
-    "dinner_slots": 4,
-    "early": "booked",
+    "dinner_slots": 11,
+    "early": "limited",
     "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "noreetuh": {
@@ -529,11 +529,11 @@
   },
   "crevette": {
     "tier": "open",
-    "dinner_slots": 28,
+    "dinner_slots": 30,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "dame": {
@@ -746,7 +746,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "bistrot ha": {
     "tier": "limited",
@@ -762,7 +762,8 @@
     "early": "booked",
     "prime": "booked",
     "late": "booked",
-    "_checked_date": "2026-11-30"
+    "_checked_date": "2026-11-30",
+    "fully_locked": true
   },
   "kashi": {
     "tier": "open",
@@ -868,11 +869,11 @@
   },
   "inga's bar": {
     "tier": "open",
-    "dinner_slots": 12,
-    "early": "available",
+    "dinner_slots": 6,
+    "early": "limited",
     "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "mrs. georgia": {
@@ -930,11 +931,11 @@
   },
   "cafe mado": {
     "tier": "open",
-    "dinner_slots": 19,
+    "dinner_slots": 25,
     "early": "available",
     "prime": "available",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "rolo's": {
@@ -948,11 +949,11 @@
   },
   "saint julivert fisherie": {
     "tier": "open",
-    "dinner_slots": 62,
+    "dinner_slots": 70,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "confidant": {
     "tier": "open",
@@ -965,11 +966,11 @@
   },
   "room 207": {
     "tier": "open",
-    "dinner_slots": 24,
+    "dinner_slots": 22,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "la bonne soupe": {
@@ -1042,19 +1043,19 @@
   },
   "pasquale jones": {
     "tier": "open",
-    "dinner_slots": 54,
+    "dinner_slots": 36,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "sushi nakazawa": {
     "tier": "open",
     "dinner_slots": 13,
     "early": "available",
-    "prime": "limited",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "prime": "available",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "loring place": {
@@ -1321,7 +1322,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "asset": {
     "tier": "open",
@@ -1413,7 +1414,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "lumlum": {
     "tier": "open",
@@ -1451,11 +1452,11 @@
   },
   "malii gramercy": {
     "tier": "open",
-    "dinner_slots": 16,
+    "dinner_slots": 17,
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "elephant district": {
     "tier": "open",
@@ -1463,7 +1464,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "avoca": {
     "tier": "open",
@@ -1506,7 +1507,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "otis": {
     "tier": "open",
@@ -1523,7 +1524,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "susukino ramen": {
     "tier": "open",
@@ -1531,15 +1532,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "thai food near me": {
     "tier": "open",
-    "dinner_slots": 54,
+    "dinner_slots": 72,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "wildflower": {
     "tier": "open",
@@ -1617,7 +1618,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "fandi mata": {
@@ -1631,11 +1632,11 @@
   },
   "amor loco": {
     "tier": "open",
-    "dinner_slots": 39,
+    "dinner_slots": 26,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "siam thai eatery": {
     "tier": "open",
@@ -1643,15 +1644,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "ozakaya": {
     "tier": "open",
-    "dinner_slots": 10,
+    "dinner_slots": 11,
     "early": "available",
-    "prime": "limited",
+    "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "evelina": {
@@ -1678,16 +1679,16 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "lunar": {
     "tier": "open",
-    "dinner_slots": 10,
+    "dinner_slots": 12,
     "early": "booked",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "terravita uptown": {
@@ -1696,7 +1697,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "osteria carlina west village": {
@@ -1718,11 +1719,11 @@
   },
   "anassa taverna astoria": {
     "tier": "open",
-    "dinner_slots": 18,
+    "dinner_slots": 23,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "suram sushi and ramen": {
     "tier": "open",
@@ -1730,7 +1731,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "cucina alba": {
@@ -1744,11 +1745,11 @@
   },
   "concrete sicilian eatery": {
     "tier": "open",
-    "dinner_slots": 28,
+    "dinner_slots": 30,
     "early": "available",
     "prime": "available",
-    "late": "booked",
-    "_checked_date": "2026-06-21",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "madre": {
@@ -1840,11 +1841,11 @@
   },
   "shuka": {
     "tier": "open",
-    "dinner_slots": 6,
-    "early": "booked",
+    "dinner_slots": 13,
+    "early": "available",
     "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "canto west village": {
@@ -1853,7 +1854,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "chili": {
@@ -1888,7 +1889,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "nourish thai": {
     "tier": "open",
@@ -1896,7 +1897,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "east harlem bottling co": {
     "tier": "open",
@@ -1913,7 +1914,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "camillo": {
     "tier": "open",
@@ -1941,12 +1942,13 @@
     "_checked_date": "2026-11-30"
   },
   "theodora": {
-    "tier": "booked",
-    "dinner_slots": 0,
+    "tier": "limited",
+    "dinner_slots": 1,
     "early": "booked",
     "prime": "booked",
     "late": "booked",
-    "_checked_date": "2026-06-18"
+    "_checked_date": "2026-11-30",
+    "fully_locked": true
   },
   "tava turkish and mediterranean": {
     "tier": "open",
@@ -1972,7 +1974,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "chez nick": {
     "tier": "open",
@@ -1993,11 +1995,11 @@
   },
   "odd sister": {
     "tier": "open",
-    "dinner_slots": 24,
-    "early": "limited",
+    "dinner_slots": 42,
+    "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "oita sushi": {
     "tier": "open",
@@ -2014,7 +2016,7 @@
     "early": "limited",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "rivercrest": {
@@ -2032,16 +2034,16 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "mikado": {
     "tier": "open",
-    "dinner_slots": 19,
+    "dinner_slots": 18,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "thirteen water": {
     "tier": "limited",
@@ -2210,11 +2212,11 @@
   },
   "sabai thai": {
     "tier": "open",
-    "dinner_slots": 18,
+    "dinner_slots": 13,
     "early": "available",
     "prime": "available",
-    "late": "available",
-    "_checked_date": "2026-06-22"
+    "late": "limited",
+    "_checked_date": "2026-11-30"
   },
   "queensboro": {
     "tier": "open",
@@ -2533,9 +2535,9 @@
     "tier": "open",
     "dinner_slots": 6,
     "early": "limited",
-    "prime": "limited",
+    "prime": "booked",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "laut": {
     "tier": "open",
@@ -2565,11 +2567,11 @@
   },
   "emily": {
     "tier": "open",
-    "dinner_slots": 5,
-    "early": "booked",
+    "dinner_slots": 6,
+    "early": "limited",
     "prime": "limited",
     "late": "booked",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "greenwood park": {
@@ -2792,7 +2794,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "uzuki": {
     "tier": "open",
@@ -2847,11 +2849,11 @@
   },
   "omakase osukaa lic": {
     "tier": "open",
-    "dinner_slots": 5,
-    "early": "limited",
-    "prime": "limited",
-    "late": "booked",
-    "_checked_date": "2026-06-23",
+    "dinner_slots": 10,
+    "early": "available",
+    "prime": "available",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "konban": {
@@ -2905,7 +2907,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "long count": {
     "tier": "open",
@@ -3163,11 +3165,11 @@
   },
   "a pasta bar": {
     "tier": "open",
-    "dinner_slots": 6,
+    "dinner_slots": 4,
     "early": "limited",
-    "prime": "limited",
+    "prime": "booked",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "aba turkish restaurant": {
@@ -3194,11 +3196,11 @@
   },
   "ace's pizza bushwick": {
     "tier": "open",
-    "dinner_slots": 23,
+    "dinner_slots": 22,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "addictive wine and tapas": {
@@ -3225,7 +3227,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "ahimsa": {
     "tier": "open",
@@ -3245,11 +3247,11 @@
   },
   "akdeniz mediterranean": {
     "tier": "open",
-    "dinner_slots": 34,
+    "dinner_slots": 24,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "akimori brooklyn": {
@@ -3328,7 +3330,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "amami sushi": {
     "tier": "open",
@@ -3386,7 +3388,7 @@
     "early": "limited",
     "prime": "limited",
     "late": "booked",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "american whiskey midtown": {
@@ -3413,7 +3415,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "anatoli 56 greek taverna": {
     "tier": "open",
@@ -3421,7 +3423,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "& son greenwich village": {
     "tier": "open",
@@ -3503,11 +3505,11 @@
   },
   "ariari": {
     "tier": "open",
-    "dinner_slots": 10,
-    "early": "limited",
+    "dinner_slots": 14,
+    "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "arno ristorante": {
@@ -3624,11 +3626,11 @@
   },
   "bar bianchi": {
     "tier": "open",
-    "dinner_slots": 26,
-    "early": "booked",
+    "dinner_slots": 64,
+    "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "bar chuzo": {
@@ -3637,7 +3639,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "bar mercer": {
     "tier": "open",
@@ -3697,7 +3699,7 @@
     "early": "limited",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "bella luna restaurant": {
@@ -3779,11 +3781,11 @@
   },
   "bibliotheque": {
     "tier": "open",
-    "dinner_slots": 5,
+    "dinner_slots": 17,
     "early": "available",
-    "prime": "booked",
-    "late": "booked",
-    "_checked_date": "2026-06-22",
+    "prime": "available",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "binondo": {
@@ -3843,7 +3845,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "bluepeakvilla": {
     "tier": "open",
@@ -4137,7 +4139,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "café china": {
@@ -4151,11 +4153,11 @@
   },
   "cafe commerce": {
     "tier": "open",
-    "dinner_slots": 4,
+    "dinner_slots": 8,
     "early": "booked",
     "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 4
   },
   "tacombi - flatiron": {
@@ -4404,7 +4406,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "chong qing lao zao": {
     "tier": "limited",
@@ -4433,12 +4435,12 @@
     "opens_in": 2
   },
   "clemente bar and studio": {
-    "tier": "open",
-    "dinner_slots": 4,
+    "tier": "limited",
+    "dinner_slots": 1,
     "early": "booked",
     "prime": "booked",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "late": "booked",
+    "_checked_date": "2026-11-30",
     "opens_in": 14
   },
   "clinton hall 36": {
@@ -4510,7 +4512,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "congee village": {
@@ -4591,11 +4593,11 @@
   },
   "crazy pizza": {
     "tier": "open",
-    "dinner_slots": 10,
-    "early": "limited",
+    "dinner_slots": 20,
+    "early": "available",
     "prime": "available",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "cross road brooklyn": {
@@ -4787,12 +4789,11 @@
   },
   "doc watsons nyc": {
     "tier": "open",
-    "dinner_slots": 38,
-    "early": "available",
+    "dinner_slots": 10,
+    "early": "booked",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
-    "opens_in": 3
+    "_checked_date": "2026-11-30"
   },
   "dock asian eatery": {
     "tier": "open",
@@ -4920,11 +4921,11 @@
   },
   "el vez ny": {
     "tier": "open",
-    "dinner_slots": 63,
+    "dinner_slots": 60,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "electric lemon": {
     "tier": "open",
@@ -5063,11 +5064,11 @@
   },
   "family meal at blue hill": {
     "tier": "open",
-    "dinner_slots": 13,
+    "dinner_slots": 9,
     "early": "available",
-    "prime": "limited",
+    "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "fancyfree": {
@@ -5129,7 +5130,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "fini williamsburg": {
     "tier": "booked",
@@ -5165,11 +5166,11 @@
   },
   "fornino greenpoint": {
     "tier": "open",
-    "dinner_slots": 50,
+    "dinner_slots": 12,
     "early": "available",
     "prime": "available",
-    "late": "available",
-    "_checked_date": "2026-06-22",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "brasserie fouquet’s new york": {
@@ -5478,7 +5479,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 7
   },
   "hellbender": {
@@ -5896,11 +5897,11 @@
   },
   "june wine bar": {
     "tier": "open",
-    "dinner_slots": 52,
+    "dinner_slots": 39,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "kaki - sushi omakase in les": {
@@ -6479,7 +6480,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "madam ji ki shaadi": {
@@ -6868,11 +6869,11 @@
   },
   "miss korea bbq": {
     "tier": "open",
-    "dinner_slots": 15,
+    "dinner_slots": 17,
     "early": "available",
     "prime": "available",
-    "late": "booked",
-    "_checked_date": "2026-06-23"
+    "late": "limited",
+    "_checked_date": "2026-11-30"
   },
   "mission ceviche union square": {
     "tier": "open",
@@ -7207,11 +7208,11 @@
   },
   "nr": {
     "tier": "open",
-    "dinner_slots": 7,
-    "early": "limited",
-    "prime": "booked",
+    "dinner_slots": 18,
+    "early": "available",
+    "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 4
   },
   "number one caviar boutique": {
@@ -7604,11 +7605,11 @@
   },
   "paros": {
     "tier": "open",
-    "dinner_slots": 15,
+    "dinner_slots": 16,
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "passerine": {
     "tier": "open",
@@ -7975,11 +7976,11 @@
   },
   "sea salt": {
     "tier": "open",
-    "dinner_slots": 16,
+    "dinner_slots": 18,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "sea thai restaurant": {
     "tier": "open",
@@ -8003,7 +8004,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "seeyamañana": {
@@ -8328,11 +8329,11 @@
   },
   "stone & soil": {
     "tier": "open",
-    "dinner_slots": 22,
+    "dinner_slots": 24,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-20",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "stout nyc bryant park": {
@@ -8618,7 +8619,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "tabaré williamsburg": {
@@ -8746,7 +8747,7 @@
     "early": "booked",
     "prime": "booked",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "taureau": {
@@ -8772,7 +8773,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "temakase williamsburg": {
     "tier": "open",
@@ -9184,7 +9185,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "togyushi": {
@@ -9469,11 +9470,11 @@
   },
   "west bank cafe": {
     "tier": "open",
-    "dinner_slots": 24,
+    "dinner_slots": 23,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "west side steakhouse": {
@@ -9499,7 +9500,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "westville - upper west side": {
     "tier": "open",
@@ -9669,7 +9670,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "zizi": {
     "tier": "open",
@@ -9694,16 +9695,16 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "the drunken munkey - ues": {
     "tier": "open",
-    "dinner_slots": 72,
+    "dinner_slots": 27,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "casa cipriani new york": {
     "tier": "open",
@@ -9750,11 +9751,11 @@
   },
   "bonafini italian restaurant": {
     "tier": "open",
-    "dinner_slots": 40,
+    "dinner_slots": 60,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "sarava - the modern bistro": {
@@ -9772,7 +9773,7 @@
     "early": "available",
     "prime": "available",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "morandi": {
@@ -9845,11 +9846,11 @@
     "_checked_date": "2026-06-18"
   },
   "_meta": {
-    "last_run": "2026-06-22",
-    "checked_date": "2026-06-22",
+    "last_run": "2026-11-30",
+    "checked_date": "2026-11-30",
     "party_size": 2,
-    "checked": 1326,
-    "failed": 474
+    "checked": 1281,
+    "failed": 519
   },
   "raf's": {
     "tier": "open",
@@ -10870,16 +10871,16 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "fortuna nyc": {
     "tier": "open",
-    "dinner_slots": 20,
+    "dinner_slots": 19,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "gitano nyc": {
     "tier": "open",
@@ -10887,7 +10888,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "the wolfe": {
@@ -10896,7 +10897,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "83 1 2": {
@@ -10910,27 +10911,27 @@
   },
   "the good good": {
     "tier": "open",
-    "dinner_slots": 16,
+    "dinner_slots": 20,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "tavern 157": {
     "tier": "open",
-    "dinner_slots": 20,
-    "early": "limited",
+    "dinner_slots": 19,
+    "early": "booked",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "vesta trattoria & wine bar": {
     "tier": "open",
-    "dinner_slots": 20,
+    "dinner_slots": 40,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "jean-georges": {
     "tier": "open",
@@ -10943,19 +10944,19 @@
   },
   "ops east village": {
     "tier": "open",
-    "dinner_slots": 46,
+    "dinner_slots": 66,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "port sa'id": {
     "tier": "open",
-    "dinner_slots": 28,
+    "dinner_slots": 30,
     "early": "available",
     "prime": "available",
-    "late": "booked",
-    "_checked_date": "2026-06-22",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "tobala": {
@@ -10964,7 +10965,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "nonna dora's pasta bar": {
@@ -10987,7 +10988,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "drai's supper club new york": {
     "tier": "open",
@@ -11012,33 +11013,33 @@
     "early": "booked",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "lungi south indian & sri lankan restaurant": {
     "tier": "open",
-    "dinner_slots": 11,
-    "early": "booked",
-    "prime": "booked",
-    "late": "available",
-    "_checked_date": "2026-06-22"
-  },
-  "highball ltd": {
-    "tier": "open",
-    "dinner_slots": 40,
+    "dinner_slots": 21,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30"
+  },
+  "highball ltd": {
+    "tier": "open",
+    "dinner_slots": 57,
+    "early": "available",
+    "prime": "available",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "kampos taverna": {
     "tier": "open",
-    "dinner_slots": 17,
+    "dinner_slots": 32,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "verde": {
@@ -11065,7 +11066,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "the edge harlem": {
     "tier": "open",
@@ -11097,11 +11098,11 @@
   },
   "mayahuel": {
     "tier": "open",
-    "dinner_slots": 42,
+    "dinner_slots": 22,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "au za’atar midtown east - 58th street": {
@@ -12639,16 +12640,16 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "cuerno": {
     "tier": "open",
-    "dinner_slots": 10,
+    "dinner_slots": 8,
     "early": "booked",
     "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "mezcali new york": {
@@ -12657,7 +12658,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "noi due carne": {
@@ -12676,20 +12677,20 @@
   },
   "nonna doras": {
     "tier": "open",
-    "dinner_slots": 8,
-    "early": "limited",
-    "prime": "limited",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "dinner_slots": 19,
+    "early": "available",
+    "prime": "available",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "fully_locked": true
   },
   "one bite omakase": {
-    "tier": "limited",
-    "dinner_slots": 3,
+    "tier": "open",
+    "dinner_slots": 4,
     "early": "limited",
     "prime": "booked",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 4
   },
   "suram - sushi & ramen (hudson yards)": {
@@ -13073,11 +13074,11 @@
   },
   "abcv": {
     "tier": "open",
-    "dinner_slots": 20,
+    "dinner_slots": 21,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "pappardella": {
@@ -13170,7 +13171,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "3 giovani": {
     "tier": "open",
@@ -13399,7 +13400,7 @@
     "early": "limited",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "palermo gramercy": {
@@ -13408,7 +13409,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "abc kitchens dumbo": {
     "tier": "open",
@@ -13453,7 +13454,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "spicy moon - chelsea": {
@@ -13470,7 +13471,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "eckhart beer co": {
     "tier": "open",
@@ -13524,7 +13525,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "le tout va bien": {
     "tier": "open",
@@ -13532,7 +13533,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "london lennie's": {
     "tier": "open",
@@ -13554,7 +13555,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "do not disturb": {
     "tier": "open",
@@ -13562,7 +13563,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "all blues": {
@@ -13971,7 +13972,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "albadawi upper east side": {
     "tier": "open",
@@ -13979,7 +13980,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "alessa": {
     "tier": "open",
@@ -14014,16 +14015,16 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "avra 48thstreet": {
     "tier": "open",
-    "dinner_slots": 16,
-    "early": "limited",
+    "dinner_slots": 20,
+    "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "ayah restaurant": {
     "tier": "open",
@@ -14067,7 +14068,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "black barn": {
@@ -14081,20 +14082,20 @@
   },
   "cafe mogador williamsburg": {
     "tier": "open",
-    "dinner_slots": 14,
-    "early": "available",
-    "prime": "limited",
-    "late": "available",
-    "_checked_date": "2026-06-23",
-    "opens_in": 3
-  },
-  "cafe zaffri": {
-    "tier": "open",
     "dinner_slots": 21,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
+    "opens_in": 3
+  },
+  "cafe zaffri": {
+    "tier": "open",
+    "dinner_slots": 20,
+    "early": "available",
+    "prime": "available",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "calaveras social": {
@@ -14103,7 +14104,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "carversteak nyc": {
     "tier": "open",
@@ -14111,16 +14112,16 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "catch nyc": {
     "tier": "open",
-    "dinner_slots": 14,
-    "early": "limited",
-    "prime": "limited",
+    "dinner_slots": 40,
+    "early": "available",
+    "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 4
   },
   "chefs table at brooklyn fare": {
@@ -14192,32 +14193,32 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "da toscano": {
     "tier": "open",
-    "dinner_slots": 40,
+    "dinner_slots": 35,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "el fish 67": {
     "tier": "open",
-    "dinner_slots": 21,
+    "dinner_slots": 13,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "emmetts on grove": {
-    "tier": "limited",
-    "dinner_slots": 3,
+    "tier": "open",
+    "dinner_slots": 4,
     "early": "booked",
     "prime": "booked",
     "late": "limited",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "fushimi time square": {
@@ -14226,7 +14227,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "gardenia terrace": {
     "tier": "open",
@@ -14234,24 +14235,24 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "graziellas restaurant and wood burning pizza": {
     "tier": "open",
-    "dinner_slots": 63,
+    "dinner_slots": 44,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "hummus kitchen ues": {
     "tier": "open",
-    "dinner_slots": 38,
+    "dinner_slots": 60,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "iwak sushi and kitchen": {
     "tier": "open",
@@ -14263,19 +14264,19 @@
   },
   "jack and charlies 118": {
     "tier": "open",
-    "dinner_slots": 22,
+    "dinner_slots": 20,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23"
+    "_checked_date": "2026-11-30"
   },
   "jr and son": {
     "tier": "open",
-    "dinner_slots": 10,
+    "dinner_slots": 8,
     "early": "limited",
-    "prime": "booked",
-    "late": "available",
-    "_checked_date": "2026-06-23"
+    "prime": "limited",
+    "late": "limited",
+    "_checked_date": "2026-11-30"
   },
   "kettl tea norman ave": {
     "tier": "limited",
@@ -14287,12 +14288,12 @@
     "opens_in": 2
   },
   "kfar brooklyn": {
-    "tier": "open",
-    "dinner_slots": 22,
-    "early": "available",
-    "prime": "available",
-    "late": "available",
-    "_checked_date": "2026-06-23"
+    "tier": "limited",
+    "dinner_slots": 0,
+    "early": "booked",
+    "prime": "booked",
+    "late": "booked",
+    "_checked_date": "2026-11-30"
   },
   "landwer cafe williamsburg": {
     "tier": "open",
@@ -14300,7 +14301,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-23",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "le rock": {
@@ -14318,15 +14319,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "lillies victorian establishment": {
-    "tier": "open",
-    "dinner_slots": 23,
-    "early": "available",
-    "prime": "available",
+    "tier": "limited",
+    "dinner_slots": 1,
+    "early": "booked",
+    "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "little charlis": {
@@ -14349,27 +14350,27 @@
   },
   "lure fishbar mercer st": {
     "tier": "open",
-    "dinner_slots": 21,
+    "dinner_slots": 16,
     "early": "available",
-    "prime": "available",
+    "prime": "limited",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "mars": {
     "tier": "open",
-    "dinner_slots": 18,
+    "dinner_slots": 19,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "mira": {
     "tier": "open",
-    "dinner_slots": 11,
+    "dinner_slots": 7,
     "early": "limited",
     "prime": "limited",
-    "late": "available",
-    "_checked_date": "2026-06-22",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "noksu": {
@@ -14387,15 +14388,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "paquita": {
     "tier": "open",
-    "dinner_slots": 12,
+    "dinner_slots": 18,
     "early": "available",
     "prime": "available",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "park terrace hotel": {
@@ -14404,16 +14405,16 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "parla ny": {
     "tier": "open",
-    "dinner_slots": 10,
-    "early": "limited",
-    "prime": "limited",
+    "dinner_slots": 14,
+    "early": "available",
+    "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "pho real": {
     "tier": "open",
@@ -14429,24 +14430,24 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "raoulsrestaurant": {
     "tier": "open",
-    "dinner_slots": 5,
-    "early": "limited",
+    "dinner_slots": 4,
+    "early": "booked",
     "prime": "booked",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 4
   },
   "rarities": {
     "tier": "limited",
-    "dinner_slots": 3,
+    "dinner_slots": 2,
     "early": "booked",
     "prime": "booked",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "rialto": {
@@ -14464,7 +14465,7 @@
     "early": "available",
     "prime": "available",
     "late": "booked",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "rosemarys": {
     "tier": "open",
@@ -14472,7 +14473,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "saga ny": {
     "tier": "booked",
@@ -14485,20 +14486,20 @@
   },
   "saikou": {
     "tier": "open",
-    "dinner_slots": 5,
+    "dinner_slots": 7,
     "early": "limited",
-    "prime": "booked",
+    "prime": "limited",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "salumeria rosi east village": {
     "tier": "open",
-    "dinner_slots": 42,
+    "dinner_slots": 36,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "sama za": {
     "tier": "open",
@@ -14511,11 +14512,11 @@
   },
   "sante fe ny": {
     "tier": "open",
-    "dinner_slots": 19,
+    "dinner_slots": 18,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "serendipity3 times square": {
     "tier": "open",
@@ -14523,15 +14524,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "speedy romeo bk": {
     "tier": "open",
-    "dinner_slots": 16,
+    "dinner_slots": 32,
     "early": "available",
     "prime": "available",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "sushi ginza": {
@@ -14540,24 +14541,24 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "sushi lin uws": {
     "tier": "open",
-    "dinner_slots": 16,
+    "dinner_slots": 13,
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "sushi w llc": {
     "tier": "open",
-    "dinner_slots": 4,
+    "dinner_slots": 5,
     "early": "limited",
-    "prime": "booked",
+    "prime": "limited",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "sushiishikawa ues": {
@@ -14566,7 +14567,7 @@
     "early": "limited",
     "prime": "limited",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "swagat indian restaurant": {
@@ -14575,15 +14576,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "szechuan mountain house manhattan": {
     "tier": "open",
     "dinner_slots": 15,
     "early": "available",
-    "prime": "booked",
+    "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "tasca": {
@@ -14592,7 +14593,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "the astarita": {
     "tier": "open",
@@ -14600,7 +14601,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "the boil noho": {
@@ -14613,12 +14614,12 @@
     "opens_in": 3
   },
   "the original buddha bodai kosher vegetarian restaurant": {
-    "tier": "booked",
-    "dinner_slots": 0,
-    "early": "booked",
-    "prime": "booked",
+    "tier": "open",
+    "dinner_slots": 23,
+    "early": "available",
+    "prime": "available",
     "late": "booked",
-    "_checked_date": "2026-06-18",
+    "_checked_date": "2026-11-30",
     "opens_in": 10
   },
   "torishin": {
@@ -14654,15 +14655,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "white olive": {
     "tier": "open",
-    "dinner_slots": 46,
+    "dinner_slots": 38,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "wild park slope": {
     "tier": "open",
@@ -14670,7 +14671,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "witch topokki": {
     "tier": "open",
@@ -14678,7 +14679,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "zensushi omakase": {
     "tier": "open",
@@ -14712,15 +14713,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "estiatorio milos - midtown new york": {
     "tier": "open",
-    "dinner_slots": 23,
+    "dinner_slots": 22,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "monte's trattoria": {
     "tier": "open",
@@ -14728,15 +14729,15 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "smør": {
     "tier": "open",
-    "dinner_slots": 13,
+    "dinner_slots": 18,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "sea fire grill": {
     "tier": "open",
@@ -14744,7 +14745,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "chela park slope": {
@@ -14753,7 +14754,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "felice 15 gold": {
     "tier": "open",
@@ -14761,7 +14762,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "giardino": {
@@ -14770,7 +14771,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "westville hudson": {
@@ -14779,7 +14780,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "yakiniku futago chelsea": {
     "tier": "booked",
@@ -14795,7 +14796,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "arte": {
     "tier": "open",
@@ -14803,7 +14804,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "peak with priceless restaurant & bar": {
@@ -14837,7 +14838,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "daphnes ny": {
     "tier": "open",
@@ -14854,7 +14855,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "smor ny": {
     "tier": "open",
@@ -14862,7 +14863,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "breeze ny": {
@@ -14871,16 +14872,16 @@
     "early": "limited",
     "prime": "available",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "gaonnuri restaurant": {
     "tier": "open",
-    "dinner_slots": 19,
+    "dinner_slots": 28,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "blt prime new york": {
@@ -14889,33 +14890,33 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "loulou petit bistro & speakeasy": {
     "tier": "open",
-    "dinner_slots": 24,
+    "dinner_slots": 23,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "nicks ristorante and pizzeria": {
     "tier": "open",
-    "dinner_slots": 15,
+    "dinner_slots": 14,
     "early": "available",
     "prime": "available",
     "late": "booked",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "kafana ny": {
     "tier": "open",
-    "dinner_slots": 69,
+    "dinner_slots": 43,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "clinton st baking co": {
     "tier": "open",
@@ -14941,7 +14942,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "miomio ny": {
     "tier": "open",
@@ -14958,7 +14959,7 @@
     "early": "booked",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "francesco soho": {
     "tier": "limited",
@@ -15342,11 +15343,11 @@
   },
   "bhi thursdays": {
     "tier": "open",
-    "dinner_slots": 23,
+    "dinner_slots": 24,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 4
   },
   "dee's": {
@@ -16112,11 +16113,11 @@
   },
   "noi due": {
     "tier": "open",
-    "dinner_slots": 20,
+    "dinner_slots": 21,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "the modern": {
@@ -16137,12 +16138,12 @@
     "opens_in": 2
   },
   "bubbys tribeca": {
-    "tier": "booked",
-    "dinner_slots": 0,
-    "early": "booked",
-    "prime": "booked",
-    "late": "booked",
-    "_checked_date": "2026-06-18",
+    "tier": "open",
+    "dinner_slots": 17,
+    "early": "available",
+    "prime": "available",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "monkey bar": {
@@ -16778,20 +16779,20 @@
   },
   "delmonicos": {
     "tier": "open",
-    "dinner_slots": 12,
+    "dinner_slots": 16,
     "early": "available",
-    "prime": "limited",
+    "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "pasta louise": {
     "tier": "open",
-    "dinner_slots": 25,
-    "early": "booked",
+    "dinner_slots": 38,
+    "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-21",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "flora nyc": {
@@ -16838,11 +16839,11 @@
   },
   "ren": {
     "tier": "open",
-    "dinner_slots": 16,
+    "dinner_slots": 18,
     "early": "limited",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "delmonico's": {
@@ -19781,20 +19782,20 @@
     "opens_in": 3
   },
   "rubirosa": {
-    "tier": "open",
-    "dinner_slots": 12,
-    "early": "booked",
-    "prime": "booked",
-    "late": "available",
-    "_checked_date": "2026-06-22"
-  },
-  "the waverly inn": {
     "tier": "limited",
-    "dinner_slots": 3,
+    "dinner_slots": 2,
     "early": "booked",
     "prime": "booked",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30"
+  },
+  "the waverly inn": {
+    "tier": "limited",
+    "dinner_slots": 2,
+    "early": "booked",
+    "prime": "booked",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 2
   },
   "veerays": {
@@ -19803,7 +19804,7 @@
     "early": "booked",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "fan fried rice bar": {
@@ -19817,20 +19818,20 @@
   },
   "côte": {
     "tier": "limited",
-    "dinner_slots": 0,
+    "dinner_slots": 2,
     "early": "booked",
     "prime": "booked",
     "late": "limited",
-    "_checked_date": "2026-06-20",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "taq - taqueria restaurant & bar - ny": {
     "tier": "open",
-    "dinner_slots": 7,
-    "early": "booked",
+    "dinner_slots": 10,
+    "early": "limited",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "ama raw bar - west village": {
@@ -19839,7 +19840,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "at nine restaurant & bar": {
     "tier": "open",
@@ -19856,7 +19857,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "handroll bar rolling": {
@@ -19865,7 +19866,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "level restaurant & bar": {
     "tier": "open",
@@ -19890,7 +19891,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "chiangmai diner & bar": {
     "tier": "open",
@@ -19898,7 +19899,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "bottega supper club": {
     "tier": "open",
@@ -19910,12 +19911,12 @@
     "opens_in": 3
   },
   "bar oliver": {
-    "tier": "limited",
-    "dinner_slots": 3,
-    "early": "booked",
-    "prime": "booked",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "tier": "open",
+    "dinner_slots": 10,
+    "early": "limited",
+    "prime": "limited",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "bangkok supper club": {
@@ -19924,7 +19925,7 @@
     "early": "booked",
     "prime": "booked",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 7
   },
   "potluck club": {
@@ -19978,21 +19979,21 @@
     "_checked_date": "2026-04-14"
   },
   "cervo's": {
-    "tier": "limited",
-    "dinner_slots": 3,
-    "early": "booked",
+    "tier": "open",
+    "dinner_slots": 7,
+    "early": "limited",
     "prime": "booked",
-    "late": "limited",
-    "_checked_date": "2026-06-22",
+    "late": "available",
+    "_checked_date": "2026-11-30",
     "opens_in": 9
   },
   "the portrait bar": {
-    "tier": "open",
-    "dinner_slots": 15,
-    "early": "limited",
-    "prime": "available",
+    "tier": "limited",
+    "dinner_slots": 1,
+    "early": "booked",
+    "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "experimental cocktail club": {
@@ -20001,7 +20002,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "tigre": {
@@ -20010,7 +20011,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "leonessa": {
@@ -20033,11 +20034,11 @@
   },
   "eavesdrop": {
     "tier": "open",
-    "dinner_slots": 17,
+    "dinner_slots": 30,
     "early": "available",
-    "prime": "booked",
+    "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "the consulate": {
@@ -20046,7 +20047,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "the yacht club": {
     "tier": "open",
@@ -20054,7 +20055,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "the terrace": {
@@ -20063,7 +20064,7 @@
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "twilight lounge": {
     "tier": "open",
@@ -20071,7 +20072,7 @@
     "early": "limited",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "chelsea living room": {
     "tier": "open",
@@ -20092,11 +20093,11 @@
   },
   "estiatorio milos": {
     "tier": "open",
-    "dinner_slots": 13,
-    "early": "available",
+    "dinner_slots": 12,
+    "early": "limited",
     "prime": "booked",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "dear strangers": {
@@ -20110,20 +20111,20 @@
   },
   "dean’s": {
     "tier": "open",
-    "dinner_slots": 6,
+    "dinner_slots": 12,
     "early": "booked",
-    "prime": "booked",
+    "prime": "limited",
     "late": "available",
-    "_checked_date": "2026-06-20",
+    "_checked_date": "2026-11-30",
     "opens_in": 13
   },
   "patsy's pizzeria flatiron": {
     "tier": "open",
-    "dinner_slots": 19,
+    "dinner_slots": 17,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "cocktail omakase": {
@@ -20137,20 +20138,20 @@
   },
   "balera": {
     "tier": "open",
-    "dinner_slots": 58,
+    "dinner_slots": 56,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-21",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "hudson local": {
     "tier": "open",
-    "dinner_slots": 19,
+    "dinner_slots": 18,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "jungsik": {
@@ -21118,11 +21119,11 @@
   },
   "elvis": {
     "tier": "limited",
-    "dinner_slots": 2,
-    "early": "limited",
+    "dinner_slots": 1,
+    "early": "booked",
     "prime": "booked",
     "late": "booked",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "gui steakhouse": {
@@ -21131,7 +21132,7 @@
     "early": "available",
     "prime": "available",
     "late": "limited",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "'ino": {
@@ -21154,11 +21155,11 @@
   },
   "ardesia wine bar": {
     "tier": "open",
-    "dinner_slots": 61,
+    "dinner_slots": 53,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   },
   "casa thirteen": {
@@ -21172,19 +21173,19 @@
   },
   "debajo": {
     "tier": "open",
-    "dinner_slots": 17,
+    "dinner_slots": 34,
     "early": "available",
     "prime": "available",
     "late": "available",
-    "_checked_date": "2026-06-22"
+    "_checked_date": "2026-11-30"
   },
   "cote 550": {
-    "tier": "booked",
-    "dinner_slots": 0,
+    "tier": "limited",
+    "dinner_slots": 1,
     "early": "booked",
     "prime": "booked",
-    "late": "booked",
-    "_checked_date": "2026-06-18",
+    "late": "limited",
+    "_checked_date": "2026-11-30",
     "opens_in": 10
   },
   "after eden": {
@@ -21206,27 +21207,27 @@
   },
   "bar bruno": {
     "tier": "open",
-    "dinner_slots": 19,
+    "dinner_slots": 14,
     "early": "available",
     "prime": "available",
-    "late": "available",
-    "_checked_date": "2026-06-22"
+    "late": "limited",
+    "_checked_date": "2026-11-30"
   },
   "dear margo": {
-    "tier": "limited",
-    "dinner_slots": 3,
+    "tier": "open",
+    "dinner_slots": 4,
     "early": "booked",
     "prime": "booked",
-    "late": "limited",
-    "_checked_date": "2026-06-22"
+    "late": "available",
+    "_checked_date": "2026-11-30"
   },
   "ms alice": {
     "tier": "open",
-    "dinner_slots": 31,
+    "dinner_slots": 13,
     "early": "available",
     "prime": "available",
-    "late": "available",
-    "_checked_date": "2026-06-22",
+    "late": "booked",
+    "_checked_date": "2026-11-30",
     "opens_in": 3
   }
 }
