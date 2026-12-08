@@ -107,7 +107,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:06.828Z",
+    "checked_date": "2026-12-08T16:00:05.348Z",
     "fully_locked": true
   },
   "tony's di napoli": {
@@ -320,7 +320,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:07.652Z"
+    "checked_date": "2026-12-08T16:00:06.458Z"
   },
   "wolfgang's steakhouse": {
     "tier": "fully_open",
@@ -371,7 +371,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:07.615Z"
+    "checked_date": "2026-12-08T16:00:06.238Z"
   },
   "il buco alimentari": {
     "tier": "limited",
@@ -768,7 +768,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:45.170Z"
+    "checked_date": "2026-12-08T16:03:39.771Z"
   },
   "insa": {
     "tier": "open",
@@ -1149,30 +1149,22 @@
     "verified_url": "https://resy.com/cities/new-york-ny/venues/confidant"
   },
   "kokomo": {
-    "tier": "open",
+    "tier": "limited",
     "early": "available",
-    "prime": "available",
-    "late": "available",
+    "prime": "booked",
+    "late": "limited",
     "has_early": true,
-    "has_prime": true,
+    "has_prime": false,
     "has_late": true,
-    "dinner_slots": 13,
+    "dinner_slots": 4,
     "sample_times": [
-      "5:00 PM",
-      "5:30 PM",
       "6:00 PM",
-      "6:30 PM",
-      "7:00 PM",
-      "7:30 PM",
-      "8:00 PM",
-      "8:30 PM",
-      "9:00 PM",
-      "9:30 PM",
+      "5:00 PM",
       "10:00 PM",
-      "10:30 PM"
+      "5:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:10.860Z"
+    "checked_date": "2026-12-08T16:00:08.335Z"
   },
   "hupo": {
     "tier": "open",
@@ -1196,7 +1188,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:13.714Z"
+    "checked_date": "2026-12-08T16:00:12.012Z"
   },
   "seva indian cuisine": {
     "tier": "open",
@@ -1221,7 +1213,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:13.672Z"
+    "checked_date": "2026-12-08T16:00:11.121Z"
   },
   "d garden": {
     "tier": "limited",
@@ -1388,7 +1380,7 @@
     "has_early": true,
     "has_prime": true,
     "has_late": true,
-    "dinner_slots": 11,
+    "dinner_slots": 12,
     "sample_times": [
       "5:00 PM",
       "5:30 PM",
@@ -1400,10 +1392,11 @@
       "8:30 PM",
       "9:00 PM",
       "9:30 PM",
-      "10:00 PM"
+      "10:00 PM",
+      "5:15 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:12.849Z"
+    "checked_date": "2026-12-08T16:00:10.438Z"
   },
   "oso": {
     "tier": "unknown",
@@ -1476,7 +1469,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:12.535Z"
+    "checked_date": "2026-12-08T16:00:10.955Z"
   },
   "kabawa": {
     "tier": "unknown",
@@ -1639,7 +1632,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:12.851Z"
+    "checked_date": "2026-12-08T16:00:10.629Z"
   },
   "meximodo": {
     "tier": "open",
@@ -1665,7 +1658,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:16.138Z"
+    "checked_date": "2026-12-08T16:00:14.095Z"
   },
   "mitsuru": {
     "tier": "unknown",
@@ -1916,7 +1909,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:16.142Z"
+    "checked_date": "2026-12-08T16:00:14.265Z"
   },
   "ginger sapori & salute": {
     "tier": "open",
@@ -1941,7 +1934,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:20.368Z"
+    "checked_date": "2026-12-08T16:00:17.254Z"
   },
   "beija flor": {
     "tier": "open",
@@ -1967,7 +1960,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:19.922Z"
+    "checked_date": "2026-12-08T16:00:17.273Z"
   },
   "un plaza grill": {
     "tier": "booked",
@@ -1980,7 +1973,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:20.959Z",
+    "checked_date": "2026-12-08T16:00:18.546Z",
     "fully_locked": true
   },
   "pascalou": {
@@ -2005,7 +1998,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:18.624Z"
+    "checked_date": "2026-12-08T16:00:16.761Z"
   },
   "shinjuku ramen": {
     "tier": "open",
@@ -2029,7 +2022,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:18.619Z"
+    "checked_date": "2026-12-08T16:00:16.201Z"
   },
   "momoya upper west": {
     "tier": "open",
@@ -2053,7 +2046,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:23.366Z"
+    "checked_date": "2026-12-08T16:00:21.586Z"
   },
   "la pecora bianca bryant park": {
     "tier": "open",
@@ -2156,7 +2149,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:23.644Z"
+    "checked_date": "2026-12-08T16:00:21.558Z"
   },
   "queens": {
     "tier": "limited",
@@ -2234,7 +2227,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:22.846Z"
+    "checked_date": "2026-12-08T16:00:20.919Z"
   },
   "hayashi japanese cuisine": {
     "tier": "limited",
@@ -2312,7 +2305,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:24.950Z"
+    "checked_date": "2026-12-08T16:00:20.681Z"
   },
   "xiang hotpot": {
     "tier": "open",
@@ -2338,7 +2331,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:26.744Z"
+    "checked_date": "2026-12-08T16:00:23.868Z"
   },
   "xiang hotpot-brooklyn": {
     "tier": "limited",
@@ -2389,7 +2382,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:26.653Z"
+    "checked_date": "2026-12-08T16:00:23.552Z"
   },
   "cactus restaurant": {
     "tier": "limited",
@@ -2493,7 +2486,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:26.998Z"
+    "checked_date": "2026-12-08T16:00:24.062Z"
   },
   "lulu mediterranean grill - edgewater": {
     "tier": "limited",
@@ -2545,7 +2538,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:28.707Z"
+    "checked_date": "2026-12-08T16:00:25.636Z"
   },
   "amy thai bistro": {
     "tier": "open",
@@ -2570,7 +2563,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:29.128Z"
+    "checked_date": "2026-12-08T16:00:26.412Z"
   },
   "daphne's": {
     "tier": "open",
@@ -2595,7 +2588,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:28.363Z"
+    "checked_date": "2026-12-08T16:00:25.389Z"
   },
   "dept. of culture": {
     "tier": "limited",
@@ -2702,7 +2695,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:29.130Z"
+    "checked_date": "2026-12-08T16:00:26.156Z"
   },
   "refried beans": {
     "tier": "open",
@@ -2728,7 +2721,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:33.303Z"
+    "checked_date": "2026-12-08T16:00:28.804Z"
   },
   "uncle peter's": {
     "tier": "open",
@@ -2753,7 +2746,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:31.374Z"
+    "checked_date": "2026-12-08T16:00:28.494Z"
   },
   "palo santo": {
     "tier": "open",
@@ -2779,7 +2772,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:30.891Z"
+    "checked_date": "2026-12-08T16:00:28.047Z"
   },
   "chef huang jian bing & peking duck": {
     "tier": "open",
@@ -2804,7 +2797,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:30.676Z"
+    "checked_date": "2026-12-08T16:00:31.397Z"
   },
   "casa tulum": {
     "tier": "open",
@@ -2830,7 +2823,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:31.192Z"
+    "checked_date": "2026-12-08T16:00:28.378Z"
   },
   "p.j. clarke's third avenue": {
     "tier": "open",
@@ -2882,7 +2875,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:35.436Z"
+    "checked_date": "2026-12-08T16:00:33.587Z"
   },
   "hao noodle chelsea": {
     "tier": "open",
@@ -2907,7 +2900,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:34.574Z"
+    "checked_date": "2026-12-08T16:00:32.987Z"
   },
   "wokuni broadway": {
     "tier": "open",
@@ -2998,7 +2991,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:35.477Z"
+    "checked_date": "2026-12-08T16:00:32.763Z"
   },
   "san patricios jersey city": {
     "tier": "open",
@@ -3024,7 +3017,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:34.940Z"
+    "checked_date": "2026-12-08T16:00:32.687Z"
   },
   "terravita edgewater": {
     "tier": "open",
@@ -3050,7 +3043,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:37.492Z"
+    "checked_date": "2026-12-08T16:00:35.809Z"
   },
   "el fish marisqueria": {
     "tier": "open",
@@ -3076,7 +3069,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:37.491Z"
+    "checked_date": "2026-12-08T16:00:35.301Z"
   },
   "orale mexican kitchen restaurants jersey city": {
     "tier": "limited",
@@ -3128,7 +3121,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:36.968Z"
+    "checked_date": "2026-12-08T16:00:35.364Z"
   },
   "hamilton pork": {
     "tier": "open",
@@ -3154,7 +3147,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:37.488Z"
+    "checked_date": "2026-12-08T16:00:36.795Z"
   },
   "kephi greek kitchen": {
     "tier": "open",
@@ -3179,7 +3172,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:38.012Z"
+    "checked_date": "2026-12-08T16:00:35.700Z"
   },
   "domodomo jersey city": {
     "tier": "open",
@@ -3204,7 +3197,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:40.152Z"
+    "checked_date": "2026-12-08T16:00:38.738Z"
   },
   "superfine": {
     "tier": "limited",
@@ -3258,7 +3251,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:40.268Z"
+    "checked_date": "2026-12-08T16:00:39.030Z"
   },
   "kafana": {
     "tier": "open",
@@ -3284,7 +3277,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:39.649Z"
+    "checked_date": "2026-12-08T16:00:38.272Z"
   },
   "am thai bistro": {
     "tier": "open",
@@ -3309,7 +3302,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:40.631Z"
+    "checked_date": "2026-12-08T16:00:38.792Z"
   },
   "grand vin": {
     "tier": "limited",
@@ -3413,7 +3406,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:42.014Z"
+    "checked_date": "2026-12-08T16:00:40.835Z"
   },
   "le bilboquet ny": {
     "tier": "open",
@@ -3439,7 +3432,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:43.079Z"
+    "checked_date": "2026-12-08T16:00:41.994Z"
   },
   "dullboy": {
     "tier": "limited",
@@ -3517,7 +3510,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:42.343Z"
+    "checked_date": "2026-12-08T16:00:41.399Z"
   },
   "the river palm terrace - edgewater": {
     "tier": "open",
@@ -3704,7 +3697,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:42.531Z"
+    "checked_date": "2026-12-08T16:00:40.561Z"
   },
   "angelina's kitchen": {
     "tier": "open",
@@ -3729,7 +3722,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:46.921Z"
+    "checked_date": "2026-12-08T16:00:43.760Z"
   },
   "angelina's ristorante": {
     "tier": "open",
@@ -3755,7 +3748,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:46.730Z"
+    "checked_date": "2026-12-08T16:00:43.561Z"
   },
   "animal": {
     "tier": "limited",
@@ -3864,7 +3857,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:49.581Z"
+    "checked_date": "2026-12-08T16:00:45.754Z"
   },
   "fbgb": {
     "tier": "limited",
@@ -3883,7 +3876,7 @@
       "7:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:49.250Z"
+    "checked_date": "2026-12-08T16:00:45.555Z"
   },
   "aberdeen barn": {
     "tier": "limited",
@@ -3906,7 +3899,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:50.917Z"
+    "checked_date": "2026-12-08T16:00:46.776Z"
   },
   "blujeen": {
     "tier": "open",
@@ -3932,7 +3925,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:52.985Z"
+    "checked_date": "2026-12-08T16:00:48.992Z"
   },
   "bottega restaurant": {
     "tier": "limited",
@@ -4062,7 +4055,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:52.452Z"
+    "checked_date": "2026-12-08T16:00:48.702Z"
   },
   "da claudio nyc ristorante": {
     "tier": "open",
@@ -4087,7 +4080,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:56.452Z"
+    "checked_date": "2026-12-08T16:00:52.460Z"
   },
   "draught 55": {
     "tier": "open",
@@ -4113,7 +4106,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:54.882Z"
+    "checked_date": "2026-12-08T16:00:50.291Z"
   },
   "el castillo de manhattan restaurant": {
     "tier": "limited",
@@ -4191,7 +4184,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:59.277Z"
+    "checked_date": "2026-12-08T16:00:54.823Z"
   },
   "famous": {
     "tier": "limited",
@@ -4230,7 +4223,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:57.476Z",
+    "checked_date": "2026-12-08T16:00:53.477Z",
     "fully_locked": true
   },
   "follia": {
@@ -4257,7 +4250,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:58.044Z"
+    "checked_date": "2026-12-08T16:00:54.669Z"
   },
   "friends and lovers": {
     "tier": "open",
@@ -4283,7 +4276,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:58.982Z"
+    "checked_date": "2026-12-08T16:00:54.564Z"
   },
   "gelso and grand": {
     "tier": "limited",
@@ -4336,7 +4329,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:01.603Z"
+    "checked_date": "2026-12-08T16:00:56.111Z"
   },
   "haidilao hot pot": {
     "tier": "open",
@@ -4362,7 +4355,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:01.417Z"
+    "checked_date": "2026-12-08T16:00:56.274Z"
   },
   "hummus kitchen": {
     "tier": "open",
@@ -4388,7 +4381,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:04.886Z"
+    "checked_date": "2026-12-08T16:00:59.497Z"
   },
   "inca's grill peruvian kitchen": {
     "tier": "open",
@@ -4439,7 +4432,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:03.698Z"
+    "checked_date": "2026-12-08T16:00:58.902Z"
   },
   "levante": {
     "tier": "booked",
@@ -4452,7 +4445,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:02.999Z",
+    "checked_date": "2026-12-08T16:00:58.141Z",
     "fully_locked": true
   },
   "lilly's craft and kitchen": {
@@ -4479,7 +4472,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:04.222Z"
+    "checked_date": "2026-12-08T16:00:59.183Z"
   },
   "lima": {
     "tier": "limited",
@@ -4557,7 +4550,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:07.699Z"
+    "checked_date": "2026-12-08T16:01:02.675Z"
   },
   "max": {
     "tier": "open",
@@ -4661,7 +4654,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:09.465Z"
+    "checked_date": "2026-12-08T16:01:05.290Z"
   },
   "ofrenda": {
     "tier": "limited",
@@ -4739,7 +4732,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:10.515Z"
+    "checked_date": "2026-12-08T16:01:05.699Z"
   },
   "porto bello": {
     "tier": "open",
@@ -4764,7 +4757,7 @@
       "5:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:09.800Z"
+    "checked_date": "2026-12-08T16:01:05.774Z"
   },
   "puerto plata restaurant": {
     "tier": "limited",
@@ -4872,7 +4865,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:12.088Z"
+    "checked_date": "2026-12-08T16:01:07.577Z"
   },
   "sage": {
     "tier": "limited",
@@ -4923,7 +4916,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:13.447Z"
+    "checked_date": "2026-12-08T16:01:07.644Z"
   },
   "san pedro": {
     "tier": "limited",
@@ -4975,7 +4968,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:12.943Z"
+    "checked_date": "2026-12-08T16:01:08.628Z"
   },
   "shogun japanese restaurant": {
     "tier": "limited",
@@ -5081,7 +5074,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:11.808Z"
+    "checked_date": "2026-12-08T16:01:07.051Z"
   },
   "szechuan mountain house": {
     "tier": "open",
@@ -5107,7 +5100,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:19.426Z"
+    "checked_date": "2026-12-08T16:01:15.978Z"
   },
   "tam sang thai kitchen": {
     "tier": "booked",
@@ -5120,7 +5113,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:20.029Z",
+    "checked_date": "2026-12-08T16:01:17.559Z",
     "fully_locked": true
   },
   "tandoor & co. restaurantnew": {
@@ -5202,7 +5195,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:21.525Z"
+    "checked_date": "2026-12-08T16:01:19.926Z"
   },
   "the pomeroy": {
     "tier": "limited",
@@ -5255,7 +5248,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:19.569Z"
+    "checked_date": "2026-12-08T16:01:16.657Z"
   },
   "udon lab": {
     "tier": "open",
@@ -5281,7 +5274,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:23.157Z"
+    "checked_date": "2026-12-08T16:01:21.414Z"
   },
   "violette's cellar": {
     "tier": "open",
@@ -5307,7 +5300,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:24.841Z"
+    "checked_date": "2026-12-08T16:01:22.780Z"
   },
   "dim sum chelsea": {
     "tier": "open",
@@ -5333,7 +5326,7 @@
       "5:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:23.621Z"
+    "checked_date": "2026-12-08T16:01:22.256Z"
   },
   "casa andrea": {
     "tier": "fully_open",
@@ -5411,7 +5404,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:24.732Z"
+    "checked_date": "2026-12-08T16:01:22.333Z"
   },
   "destefano's steakhouse": {
     "tier": "open",
@@ -5436,7 +5429,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:26.241Z"
+    "checked_date": "2026-12-08T16:01:24.359Z"
   },
   "sushi 456": {
     "tier": "open",
@@ -5462,7 +5455,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:26.764Z"
+    "checked_date": "2026-12-08T16:01:24.880Z"
   },
   "gold taste": {
     "tier": "limited",
@@ -5527,7 +5520,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:28.609Z",
+    "checked_date": "2026-12-08T16:01:26.528Z",
     "fully_locked": true
   },
   "er hot pot": {
@@ -5554,7 +5547,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:29.395Z"
+    "checked_date": "2026-12-08T16:01:27.505Z"
   },
   "ye's apothecary": {
     "tier": "open",
@@ -5593,7 +5586,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:32.624Z",
+    "checked_date": "2026-12-08T16:01:29.066Z",
     "fully_locked": true
   },
   "siam thai restaurant": {
@@ -5646,7 +5639,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:33.091Z"
+    "checked_date": "2026-12-08T16:01:29.604Z"
   },
   "taste from everest": {
     "tier": "open",
@@ -5672,7 +5665,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:34.112Z"
+    "checked_date": "2026-12-08T16:01:30.121Z"
   },
   "mello bistro": {
     "tier": "open",
@@ -5698,7 +5691,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:33.056Z"
+    "checked_date": "2026-12-08T16:01:29.602Z"
   },
   "harlemite": {
     "tier": "open",
@@ -5723,7 +5716,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:53.794Z"
+    "checked_date": "2026-12-08T16:03:47.543Z"
   },
   "steak frites bistro": {
     "tier": "open",
@@ -5749,7 +5742,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:37.252Z"
+    "checked_date": "2026-12-08T16:01:33.071Z"
   },
   "the office of mr moto": {
     "tier": "limited",
@@ -5774,7 +5767,7 @@
       "11:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:35.933Z"
+    "checked_date": "2026-12-08T16:01:31.715Z"
   },
   "sogno toscana": {
     "tier": "open",
@@ -5799,7 +5792,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:36.930Z"
+    "checked_date": "2026-12-08T16:01:32.216Z"
   },
   "dakota's on the cove": {
     "tier": "booked",
@@ -5812,7 +5805,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:38.354Z",
+    "checked_date": "2026-12-08T16:01:34.020Z",
     "fully_locked": true
   },
   "guest new york": {
@@ -5839,7 +5832,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:39.444Z"
+    "checked_date": "2026-12-08T16:01:35.408Z"
   },
   "ayy chihuahua": {
     "tier": "open",
@@ -5865,7 +5858,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:39.354Z"
+    "checked_date": "2026-12-08T16:01:35.410Z"
   },
   "la sirène soho": {
     "tier": "limited",
@@ -5942,7 +5935,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:40.919Z"
+    "checked_date": "2026-12-08T16:01:37.457Z"
   },
   "zen sushi omakase": {
     "tier": "open",
@@ -5968,7 +5961,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:40.654Z"
+    "checked_date": "2026-12-08T16:01:36.936Z"
   },
   "otani": {
     "tier": "open",
@@ -5994,7 +5987,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:41.646Z"
+    "checked_date": "2026-12-08T16:01:38.043Z"
   },
   "ponte modern american": {
     "tier": "limited",
@@ -6046,7 +6039,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:43.549Z"
+    "checked_date": "2026-12-08T16:01:39.641Z"
   },
   "djon djon": {
     "tier": "open",
@@ -6072,7 +6065,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:44.607Z"
+    "checked_date": "2026-12-08T16:01:41.130Z"
   },
   "sushi saikou": {
     "tier": "open",
@@ -6097,7 +6090,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:43.026Z"
+    "checked_date": "2026-12-08T16:01:39.557Z"
   },
   "grata thai cuisine": {
     "tier": "booked",
@@ -6110,7 +6103,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:45.437Z",
+    "checked_date": "2026-12-08T16:01:41.978Z",
     "fully_locked": true
   },
   "fan szechuan": {
@@ -6137,7 +6130,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:46.231Z"
+    "checked_date": "2026-12-08T16:01:42.703Z"
   },
   "rudraks fine indian cuisine": {
     "tier": "limited",
@@ -6189,7 +6182,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:50.185Z"
+    "checked_date": "2026-12-08T16:01:45.126Z"
   },
   "mikiya wagyu shabu house": {
     "tier": "booked",
@@ -6202,7 +6195,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:49.609Z",
+    "checked_date": "2026-12-08T16:01:44.794Z",
     "fully_locked": true
   },
   "le petit pecheur": {
@@ -6228,7 +6221,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:51.403Z"
+    "checked_date": "2026-12-08T16:01:46.062Z"
   },
   "mamasushi williamsburg": {
     "tier": "open",
@@ -6254,7 +6247,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:50.881Z"
+    "checked_date": "2026-12-08T16:01:46.018Z"
   },
   "tan": {
     "tier": "open",
@@ -6280,7 +6273,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:53.508Z"
+    "checked_date": "2026-12-08T16:01:48.185Z"
   },
   "little basil thai": {
     "tier": "open",
@@ -6304,7 +6297,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:53.614Z"
+    "checked_date": "2026-12-08T16:01:48.113Z"
   },
   "plus de vin": {
     "tier": "open",
@@ -6330,7 +6323,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:53.563Z"
+    "checked_date": "2026-12-08T16:01:47.951Z"
   },
   "teakwood thai chophouse": {
     "tier": "open",
@@ -6356,7 +6349,7 @@
       "9:45 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:53.101Z"
+    "checked_date": "2026-12-08T16:01:47.488Z"
   },
   "simply noodles & dim sum": {
     "tier": "open",
@@ -6381,7 +6374,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:55.656Z"
+    "checked_date": "2026-12-08T16:01:50.569Z"
   },
   "los cuernos": {
     "tier": "open",
@@ -6407,7 +6400,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:55.272Z"
+    "checked_date": "2026-12-08T16:01:49.754Z"
   },
   "la terraza mexican grill": {
     "tier": "open",
@@ -6433,7 +6426,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:57.879Z"
+    "checked_date": "2026-12-08T16:01:52.670Z"
   },
   "sawaan thai": {
     "tier": "open",
@@ -6459,7 +6452,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:57.417Z"
+    "checked_date": "2026-12-08T16:01:52.144Z"
   },
   "chor bazaar": {
     "tier": "limited",
@@ -6480,7 +6473,7 @@
       "7:45 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:56.921Z"
+    "checked_date": "2026-12-08T16:01:52.143Z"
   },
   "made in miami": {
     "tier": "limited",
@@ -6583,7 +6576,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:58.041Z"
+    "checked_date": "2026-12-08T16:01:52.667Z"
   },
   "settepani": {
     "tier": "limited",
@@ -6599,7 +6592,7 @@
       "11:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:00.110Z"
+    "checked_date": "2026-12-08T16:01:54.900Z"
   },
   "chotto matte": {
     "tier": "open",
@@ -6625,7 +6618,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:59.581Z"
+    "checked_date": "2026-12-08T16:01:54.314Z"
   },
   "yakiniku great": {
     "tier": "open",
@@ -6651,7 +6644,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:02.416Z"
+    "checked_date": "2026-12-08T16:01:57.199Z"
   },
   "santa fe restaurant": {
     "tier": "limited",
@@ -6729,7 +6722,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:02.197Z"
+    "checked_date": "2026-12-08T16:01:56.672Z"
   },
   "dziupla": {
     "tier": "open",
@@ -6755,7 +6748,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:04.510Z"
+    "checked_date": "2026-12-08T16:01:59.300Z"
   },
   "bacaro": {
     "tier": "open",
@@ -6781,7 +6774,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:04.612Z"
+    "checked_date": "2026-12-08T16:01:59.487Z"
   },
   "soho sushi": {
     "tier": "open",
@@ -6805,7 +6798,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:04.865Z"
+    "checked_date": "2026-12-08T16:02:00.010Z"
   },
   "kesari indian cuisine": {
     "tier": "open",
@@ -6831,7 +6824,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:04.738Z"
+    "checked_date": "2026-12-08T16:01:59.486Z"
   },
   "mazzat": {
     "tier": "limited",
@@ -6909,7 +6902,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:08.544Z"
+    "checked_date": "2026-12-08T16:02:03.183Z"
   },
   "el santo": {
     "tier": "limited",
@@ -6960,7 +6953,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:07.657Z"
+    "checked_date": "2026-12-08T16:02:02.126Z"
   },
   "da raffaele": {
     "tier": "limited",
@@ -7038,7 +7031,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:07.662Z"
+    "checked_date": "2026-12-08T16:02:02.681Z"
   },
   "haam caribbean plant cuisine": {
     "tier": "open",
@@ -7064,7 +7057,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:07.311Z"
+    "checked_date": "2026-12-08T16:02:02.342Z"
   },
   "asian fusion grills & sushi": {
     "tier": "limited",
@@ -7171,7 +7164,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:10.961Z"
+    "checked_date": "2026-12-08T16:02:05.887Z"
   },
   "cantina 46": {
     "tier": "limited",
@@ -7226,7 +7219,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:11.142Z"
+    "checked_date": "2026-12-08T16:02:05.351Z"
   },
   "crabtree's restaurant": {
     "tier": "limited",
@@ -7277,7 +7270,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:14.777Z"
+    "checked_date": "2026-12-08T16:02:07.958Z"
   },
   "faubourg weehawken": {
     "tier": "limited",
@@ -7316,7 +7309,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:14.201Z",
+    "checked_date": "2026-12-08T16:02:07.457Z",
     "fully_locked": true
   },
   "fusionista": {
@@ -7367,7 +7360,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:14.481Z"
+    "checked_date": "2026-12-08T16:02:07.872Z"
   },
   "gioia mia": {
     "tier": "limited",
@@ -7444,7 +7437,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:17.625Z"
+    "checked_date": "2026-12-08T16:02:11.614Z"
   },
   "frida": {
     "tier": "limited",
@@ -7626,7 +7619,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:18.142Z"
+    "checked_date": "2026-12-08T16:02:11.546Z"
   },
   "minka nikkei": {
     "tier": "limited",
@@ -7788,7 +7781,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:21.106Z"
+    "checked_date": "2026-12-08T16:02:14.684Z"
   },
   "sant ambroeus café at sothebys": {
     "tier": "limited",
@@ -7884,7 +7877,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:20.894Z"
+    "checked_date": "2026-12-08T16:02:13.980Z"
   },
   "spice palace indian restaurant": {
     "tier": "open",
@@ -7910,7 +7903,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:23.412Z"
+    "checked_date": "2026-12-08T16:02:16.788Z"
   },
   "sweet t’s southern eatery - montclair": {
     "tier": "limited",
@@ -7962,7 +7955,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:23.912Z"
+    "checked_date": "2026-12-08T16:02:19.399Z"
   },
   "the ridge house": {
     "tier": "limited",
@@ -8094,7 +8087,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:25.493Z"
+    "checked_date": "2026-12-08T16:02:21.621Z"
   },
   "veerays": {
     "tier": "limited",
@@ -8318,7 +8311,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:24.770Z",
+    "checked_date": "2026-12-08T16:02:20.217Z",
     "fully_locked": true
   },
   "paesano of mulberry street": {
@@ -8370,7 +8363,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:28.627Z"
+    "checked_date": "2026-12-08T16:02:23.711Z"
   },
   "love korean bbq": {
     "tier": "open",
@@ -8396,7 +8389,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:28.654Z"
+    "checked_date": "2026-12-08T16:02:23.713Z"
   },
   "mughlai grill": {
     "tier": "open",
@@ -8422,7 +8415,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:28.633Z"
+    "checked_date": "2026-12-08T16:02:24.121Z"
   },
   "athena mediterranean cuisine": {
     "tier": "open",
@@ -8447,7 +8440,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:28.729Z"
+    "checked_date": "2026-12-08T16:02:23.712Z"
   },
   "sathi": {
     "tier": "open",
@@ -8472,7 +8465,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:31.011Z"
+    "checked_date": "2026-12-08T16:02:26.229Z"
   },
   "trattoria pesce pasta": {
     "tier": "limited",
@@ -8513,7 +8506,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:29.923Z",
+    "checked_date": "2026-12-08T16:02:25.234Z",
     "fully_locked": true
   },
   "gradisca": {
@@ -8566,7 +8559,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:33.350Z"
+    "checked_date": "2026-12-08T16:02:28.369Z"
   },
   "chomp chomp thai kitchen": {
     "tier": "open",
@@ -8591,7 +8584,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:33.034Z"
+    "checked_date": "2026-12-08T16:02:28.324Z"
   },
   "il punto ristorante": {
     "tier": "open",
@@ -8643,7 +8636,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:33.035Z"
+    "checked_date": "2026-12-08T16:02:28.325Z"
   },
   "fogo de chao brazilian steakhouse": {
     "tier": "open",
@@ -8772,7 +8765,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:36.666Z"
+    "checked_date": "2026-12-08T16:02:32.049Z"
   },
   "smorgas chef at scandinavia house": {
     "tier": "limited",
@@ -8824,7 +8817,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:38.948Z"
+    "checked_date": "2026-12-08T16:02:33.912Z"
   },
   "punch": {
     "tier": "limited",
@@ -8876,7 +8869,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:38.589Z"
+    "checked_date": "2026-12-08T16:02:33.780Z"
   },
   "westville chelsea": {
     "tier": "open",
@@ -8928,7 +8921,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:38.922Z"
+    "checked_date": "2026-12-08T16:02:34.086Z"
   },
   "giano restaurant": {
     "tier": "open",
@@ -9006,7 +8999,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:41.211Z"
+    "checked_date": "2026-12-08T16:02:36.186Z"
   },
   "gao's bbq & crab": {
     "tier": "open",
@@ -9084,7 +9077,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:40.689Z"
+    "checked_date": "2026-12-08T16:02:35.334Z"
   },
   "izakaya": {
     "tier": "open",
@@ -9217,7 +9210,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:41.212Z"
+    "checked_date": "2026-12-08T16:02:36.187Z"
   },
   "italianissimo ristorante": {
     "tier": "open",
@@ -9243,7 +9236,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:43.479Z"
+    "checked_date": "2026-12-08T16:02:38.447Z"
   },
   "farida": {
     "tier": "open",
@@ -9269,7 +9262,7 @@
       "10:45 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:46.113Z"
+    "checked_date": "2026-12-08T16:02:39.462Z"
   },
   "margie's": {
     "tier": "open",
@@ -9295,7 +9288,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:43.482Z"
+    "checked_date": "2026-12-08T16:02:43.238Z"
   },
   "izakaya seasun": {
     "tier": "open",
@@ -9321,7 +9314,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:47.579Z"
+    "checked_date": "2026-12-08T16:02:44.693Z"
   },
   "goku kitchen": {
     "tier": "booked",
@@ -9334,7 +9327,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:47.201Z",
+    "checked_date": "2026-12-08T16:02:44.280Z",
     "fully_locked": true
   },
   "safina": {
@@ -9360,7 +9353,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:50.653Z"
+    "checked_date": "2026-12-08T16:02:48.245Z"
   },
   "easy joy dim sum & ayce hot pot": {
     "tier": "open",
@@ -9386,7 +9379,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:51.217Z"
+    "checked_date": "2026-12-08T16:02:48.968Z"
   },
   "il nonno": {
     "tier": "open",
@@ -9411,7 +9404,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:50.655Z"
+    "checked_date": "2026-12-08T16:02:48.505Z"
   },
   "jackson hole burgers": {
     "tier": "open",
@@ -9460,7 +9453,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:50.654Z"
+    "checked_date": "2026-12-08T16:02:48.244Z"
   },
   "la pecora bianca - nomad": {
     "tier": "open",
@@ -9510,7 +9503,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:53.274Z"
+    "checked_date": "2026-12-08T16:02:50.864Z"
   },
   "cellini italian restaurant": {
     "tier": "limited",
@@ -9562,7 +9555,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:53.273Z"
+    "checked_date": "2026-12-08T16:02:50.866Z"
   },
   "caravaggio restaurant": {
     "tier": "open",
@@ -9587,7 +9580,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:53.275Z"
+    "checked_date": "2026-12-08T16:02:51.453Z"
   },
   "alcala restaurant": {
     "tier": "open",
@@ -9639,7 +9632,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:53.560Z"
+    "checked_date": "2026-12-08T16:02:50.991Z"
   },
   "tri dim shanghai": {
     "tier": "open",
@@ -9664,7 +9657,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:53.790Z"
+    "checked_date": "2026-12-08T16:02:51.455Z"
   },
   "bobby van's 230 park": {
     "tier": "limited",
@@ -9705,7 +9698,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:55.362Z"
+    "checked_date": "2026-12-08T16:02:52.968Z"
   },
   "99 favor taste": {
     "tier": "open",
@@ -9731,7 +9724,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:00.248Z"
+    "checked_date": "2026-12-08T16:02:56.141Z"
   },
   "amber upper west": {
     "tier": "open",
@@ -9755,7 +9748,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:56.001Z"
+    "checked_date": "2026-12-08T16:02:53.535Z"
   },
   "jasper's taphouse": {
     "tier": "open",
@@ -9862,7 +9855,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:02.183Z"
+    "checked_date": "2026-12-08T16:02:58.258Z"
   },
   "mediterraneo": {
     "tier": "open",
@@ -9888,7 +9881,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:02.999Z"
+    "checked_date": "2026-12-08T16:02:58.721Z"
   },
   "luna rossa ristorante": {
     "tier": "open",
@@ -9940,7 +9933,7 @@
       "10:15 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:02.361Z"
+    "checked_date": "2026-12-08T16:02:58.213Z"
   },
   "em vietnamese bistro": {
     "tier": "limited",
@@ -9992,7 +9985,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:02.719Z"
+    "checked_date": "2026-12-08T16:02:58.427Z"
   },
   "tri dim west": {
     "tier": "open",
@@ -10017,7 +10010,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:49.699Z"
+    "checked_date": "2026-12-08T16:03:44.191Z"
   },
   "chubby crab - asian wok & cajun kitchen": {
     "tier": "booked",
@@ -10057,7 +10050,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:04.279Z"
+    "checked_date": "2026-12-08T16:02:59.978Z"
   },
   "love mama": {
     "tier": "booked",
@@ -10070,7 +10063,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:04.361Z",
+    "checked_date": "2026-12-08T16:02:59.961Z",
     "fully_locked": true
   },
   "joe & pat's nyc": {
@@ -10097,7 +10090,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:08.140Z"
+    "checked_date": "2026-12-08T16:03:04.023Z"
   },
   "caliente cab co.": {
     "tier": "open",
@@ -10148,7 +10141,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:08.297Z"
+    "checked_date": "2026-12-08T16:03:04.491Z"
   },
   "anjappar indian cuisine": {
     "tier": "open",
@@ -10174,7 +10167,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:08.994Z"
+    "checked_date": "2026-12-08T16:03:04.512Z"
   },
   "tarallucci e vino nomad": {
     "tier": "limited",
@@ -10254,7 +10247,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:11.843Z"
+    "checked_date": "2026-12-08T16:03:07.173Z"
   },
   "the irish exit": {
     "tier": "limited",
@@ -10306,7 +10299,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:10.570Z"
+    "checked_date": "2026-12-08T16:03:05.838Z"
   },
   "hudson malone: a new york joint": {
     "tier": "open",
@@ -10332,7 +10325,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:10.352Z"
+    "checked_date": "2026-12-08T16:03:06.295Z"
   },
   "thai pavilion nyc": {
     "tier": "open",
@@ -10382,7 +10375,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:13.812Z"
+    "checked_date": "2026-12-08T16:03:09.292Z"
   },
   "nittis italian restaurant in hell's kitchen": {
     "tier": "open",
@@ -10408,7 +10401,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:14.243Z"
+    "checked_date": "2026-12-08T16:03:09.365Z"
   },
   "alachi masala": {
     "tier": "booked",
@@ -10421,7 +10414,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:14.953Z",
+    "checked_date": "2026-12-08T16:03:10.785Z",
     "fully_locked": true
   },
   "azara kitchen llc": {
@@ -10448,7 +10441,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:17.428Z"
+    "checked_date": "2026-12-08T16:03:12.896Z"
   },
   "tampopo kitchen": {
     "tier": "open",
@@ -10473,7 +10466,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:16.662Z"
+    "checked_date": "2026-12-08T16:03:12.449Z"
   },
   "white star warren street": {
     "tier": "open",
@@ -10498,7 +10491,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:19.786Z"
+    "checked_date": "2026-12-08T16:03:14.802Z"
   },
   "bass and bourbon": {
     "tier": "limited",
@@ -10549,7 +10542,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:18.647Z"
+    "checked_date": "2026-12-08T16:03:14.461Z"
   },
   "san giuseppe": {
     "tier": "limited",
@@ -10626,7 +10619,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:19.037Z"
+    "checked_date": "2026-12-08T16:03:14.459Z"
   },
   "cork & slice bk": {
     "tier": "limited",
@@ -10691,7 +10684,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:22.272Z",
+    "checked_date": "2026-12-08T16:03:21.619Z",
     "fully_locked": true
   },
   "amilias": {
@@ -10718,7 +10711,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:22.747Z"
+    "checked_date": "2026-12-08T16:03:17.354Z"
   },
   "best 164": {
     "tier": "open",
@@ -10744,7 +10737,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:28.060Z"
+    "checked_date": "2026-12-08T16:03:25.460Z"
   },
   "funny bbq": {
     "tier": "open",
@@ -10770,7 +10763,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:29.970Z"
+    "checked_date": "2026-12-08T16:03:27.108Z"
   },
   "lunera": {
     "tier": "open",
@@ -10796,7 +10789,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:36.258Z"
+    "checked_date": "2026-12-08T16:03:32.011Z"
   },
   "lutali": {
     "tier": "open",
@@ -10822,7 +10815,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:35.737Z"
+    "checked_date": "2026-12-08T16:03:30.934Z"
   },
   "psari": {
     "tier": "open",
@@ -10848,7 +10841,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:39.035Z"
+    "checked_date": "2026-12-08T16:03:34.669Z"
   },
   "real madrid": {
     "tier": "open",
@@ -10873,7 +10866,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:38.942Z"
+    "checked_date": "2026-12-08T16:03:34.716Z"
   },
   "siempre": {
     "tier": "open",
@@ -10899,7 +10892,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:38.883Z"
+    "checked_date": "2026-12-08T16:03:33.888Z"
   },
   "the little pig": {
     "tier": "open",
@@ -10925,7 +10918,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:41.002Z"
+    "checked_date": "2026-12-08T16:03:36.504Z"
   },
   "dhamaka": {
     "tier": "limited",
@@ -10976,7 +10969,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:43.285Z"
+    "checked_date": "2026-12-08T16:03:38.167Z"
   },
   "nerina": {
     "tier": "open",
@@ -11133,7 +11126,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:43.301Z"
+    "checked_date": "2026-12-08T16:03:38.216Z"
   },
   "eyval": {
     "tier": "limited",
@@ -11198,7 +11191,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:43.195Z",
+    "checked_date": "2026-12-08T16:03:38.156Z",
     "fully_locked": true
   },
   "cafe sabarsky": {
@@ -11279,7 +11272,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:43.253Z"
+    "checked_date": "2026-12-08T16:03:38.252Z"
   },
   "rubirosa": {
     "tier": "limited",
@@ -11409,7 +11402,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:46.744Z"
+    "checked_date": "2026-12-08T16:03:41.225Z"
   },
   "bua": {
     "tier": "open",
@@ -11435,7 +11428,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:47.274Z"
+    "checked_date": "2026-12-08T16:03:41.755Z"
   },
   "edo japanese restaurant": {
     "tier": "booked",
@@ -11529,7 +11522,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:49.079Z"
+    "checked_date": "2026-12-08T16:03:43.546Z"
   },
   "delbianco prime": {
     "tier": "open",
@@ -11555,7 +11548,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:49.627Z"
+    "checked_date": "2026-12-08T16:03:43.902Z"
   },
   "five acres": {
     "tier": "open",
@@ -11606,7 +11599,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:49.150Z"
+    "checked_date": "2026-12-08T16:03:43.288Z"
   },
   "chemistry room": {
     "tier": "open",
@@ -11632,7 +11625,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:51.615Z"
+    "checked_date": "2026-12-08T16:03:45.700Z"
   },
   "swagat": {
     "tier": "open",
@@ -11657,7 +11650,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:51.700Z"
+    "checked_date": "2026-12-08T16:03:46.015Z"
   },
   "han dynasty - uws": {
     "tier": "open",
@@ -11683,7 +11676,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:52.067Z"
+    "checked_date": "2026-12-08T16:03:46.033Z"
   },
   "mari ne": {
     "tier": "limited",
@@ -11706,7 +11699,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:52.029Z"
+    "checked_date": "2026-12-08T16:03:46.069Z"
   },
   "chinta": {
     "tier": "open",
@@ -11732,7 +11725,7 @@
       "9:45 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:53.784Z"
+    "checked_date": "2026-12-08T16:03:47.755Z"
   },
   "yasubee ramen": {
     "tier": "open",
@@ -11757,7 +11750,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:53.915Z"
+    "checked_date": "2026-12-08T16:03:48.178Z"
   },
   "bondi sushi": {
     "tier": "limited",
@@ -11860,7 +11853,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:57.810Z"
+    "checked_date": "2026-12-08T16:03:51.766Z"
   },
   "fonda tribeca": {
     "tier": "open",
@@ -11940,7 +11933,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:57.750Z"
+    "checked_date": "2026-12-08T16:03:52.029Z"
   },
   "el asadero mexican grill fort": {
     "tier": "limited",
@@ -12031,7 +12024,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:58.875Z",
+    "checked_date": "2026-12-08T16:03:52.982Z",
     "fully_locked": true
   },
   "fonda park slope": {
@@ -12057,7 +12050,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:02.542Z"
+    "checked_date": "2026-12-08T16:03:56.474Z"
   },
   "il villaggio": {
     "tier": "limited",
@@ -12343,7 +12336,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:05.617Z"
+    "checked_date": "2026-12-08T16:03:58.572Z"
   },
   "oda house - brooklyn": {
     "tier": "booked",
@@ -12356,7 +12349,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:04.292Z",
+    "checked_date": "2026-12-08T16:03:57.555Z",
     "fully_locked": true
   },
   "gosht steakhouse": {
@@ -12409,7 +12402,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:05.198Z"
+    "checked_date": "2026-12-08T16:03:58.184Z"
   },
   "179 bar & grill": {
     "tier": "limited",
@@ -12463,7 +12456,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:04.798Z"
+    "checked_date": "2026-12-08T16:03:58.057Z"
   },
   "ariella's restaurant": {
     "tier": "limited",
@@ -12925,7 +12918,7 @@
       "10:45 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:07.509Z"
+    "checked_date": "2026-12-08T16:04:00.189Z"
   },
   "hui restaurant & bar": {
     "tier": "limited",
@@ -13032,7 +13025,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:11.041Z"
+    "checked_date": "2026-12-08T16:04:04.008Z"
   },
   "gabriel's italian bar and restaurant": {
     "tier": "open",
@@ -13058,7 +13051,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:10.334Z"
+    "checked_date": "2026-12-08T16:04:03.736Z"
   },
   "schilling restaurant & bar": {
     "tier": "open",
@@ -13083,7 +13076,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:10.629Z"
+    "checked_date": "2026-12-08T16:04:04.919Z"
   },
   "taq - taqueria restaurant & bar - ny": {
     "tier": "limited",
@@ -13450,7 +13443,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:13.224Z"
+    "checked_date": "2026-12-08T16:04:07.227Z"
   },
   "bar mexicana": {
     "tier": "limited",
@@ -13531,7 +13524,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:14.596Z"
+    "checked_date": "2026-12-08T16:04:08.596Z"
   },
   "bangkok supper club": {
     "tier": "limited",
@@ -13609,7 +13602,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:13.845Z"
+    "checked_date": "2026-12-08T16:04:07.412Z"
   },
   "blake’s tavern": {
     "tier": "limited",
@@ -13947,7 +13940,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:08.744Z"
+    "checked_date": "2026-12-08T16:00:06.240Z"
   },
   "aquavit restaurant": {
     "tier": "fully_open",
@@ -14254,7 +14247,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:45.746Z"
+    "checked_date": "2026-12-08T16:03:40.668Z"
   },
   "blue ribbon brasserie": {
     "tier": "open",
@@ -14280,7 +14273,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:15.571Z"
+    "checked_date": "2026-12-08T16:00:13.921Z"
   },
   "grand banks": {
     "tier": "open",
@@ -14332,7 +14325,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:17.086Z"
+    "checked_date": "2026-12-08T16:00:14.833Z"
   },
   "la pecora bianca - soho": {
     "tier": "open",
@@ -14384,7 +14377,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:26.476Z"
+    "checked_date": "2026-12-08T16:00:23.018Z"
   },
   "bea": {
     "tier": "open",
@@ -14410,7 +14403,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:46.974Z"
+    "checked_date": "2026-12-08T16:00:43.678Z"
   },
   "cecconi's at the ned nomad": {
     "tier": "open",
@@ -14436,7 +14429,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:26.806Z"
+    "checked_date": "2026-12-08T16:04:33.633Z"
   },
   "kikoo sushi": {
     "tier": "open",
@@ -14462,7 +14455,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:02.946Z"
+    "checked_date": "2026-12-08T16:00:58.146Z"
   },
   "made in mexico": {
     "tier": "booked",
@@ -14475,7 +14468,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:06.007Z",
+    "checked_date": "2026-12-08T16:01:00.425Z",
     "fully_locked": true
   },
   "new garden restaurant": {
@@ -14502,7 +14495,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:07.145Z"
+    "checked_date": "2026-12-08T16:01:01.628Z"
   },
   "fork and vine": {
     "tier": "open",
@@ -14528,7 +14521,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:09.716Z"
+    "checked_date": "2026-12-08T16:01:04.429Z"
   },
   "the islands": {
     "tier": "open",
@@ -14580,7 +14573,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:27.384Z"
+    "checked_date": "2026-12-08T16:01:24.883Z"
   },
   "caviar by dnhg": {
     "tier": "limited",
@@ -14603,7 +14596,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:36.732Z"
+    "checked_date": "2026-12-08T16:01:32.431Z"
   },
   "koon taste of siam": {
     "tier": "open",
@@ -14628,7 +14621,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:39.352Z"
+    "checked_date": "2026-12-08T16:01:35.366Z"
   },
   "china river": {
     "tier": "open",
@@ -14653,7 +14646,7 @@
       "6:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:38.976Z"
+    "checked_date": "2026-12-08T16:01:34.848Z"
   },
   "mountain house midtown": {
     "tier": "open",
@@ -14679,7 +14672,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:43.585Z"
+    "checked_date": "2026-12-08T16:01:40.096Z"
   },
   "the modern": {
     "tier": "open",
@@ -14731,7 +14724,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:48.788Z"
+    "checked_date": "2026-12-08T16:01:43.900Z"
   },
   "aroqa": {
     "tier": "open",
@@ -14757,7 +14750,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:46.508Z"
+    "checked_date": "2026-12-08T16:01:43.239Z"
   },
   "hearty and healthy": {
     "tier": "open",
@@ -14783,7 +14776,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:50.616Z"
+    "checked_date": "2026-12-08T16:01:45.601Z"
   },
   "kid": {
     "tier": "open",
@@ -14809,7 +14802,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:53.502Z"
+    "checked_date": "2026-12-08T16:01:48.469Z"
   },
   "clara": {
     "tier": "limited",
@@ -14830,7 +14823,7 @@
       "8:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:54.845Z"
+    "checked_date": "2026-12-08T16:01:50.193Z"
   },
   "rei": {
     "tier": "open",
@@ -14856,7 +14849,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:57.414Z"
+    "checked_date": "2026-12-08T16:01:52.298Z"
   },
   "bloomfield steak & seafood house": {
     "tier": "open",
@@ -14908,7 +14901,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:01.577Z"
+    "checked_date": "2026-12-08T16:01:56.613Z"
   },
   "bobby van's steakhouse - 50th street": {
     "tier": "open",
@@ -14960,7 +14953,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:12.983Z"
+    "checked_date": "2026-12-08T16:02:04.974Z"
   },
   "atlas kitchen": {
     "tier": "open",
@@ -15038,7 +15031,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:17.693Z"
+    "checked_date": "2026-12-08T16:02:11.663Z"
   },
   "plantmade": {
     "tier": "open",
@@ -15090,7 +15083,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:21.022Z"
+    "checked_date": "2026-12-08T16:02:14.527Z"
   },
   "the ribbon": {
     "tier": "open",
@@ -15116,7 +15109,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:23.388Z"
+    "checked_date": "2026-12-08T16:02:16.786Z"
   },
   "veeraswamy": {
     "tier": "open",
@@ -15141,7 +15134,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:26.263Z"
+    "checked_date": "2026-12-08T16:02:21.506Z"
   },
   "ferdi": {
     "tier": "open",
@@ -15167,7 +15160,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:26.343Z"
+    "checked_date": "2026-12-08T16:02:21.507Z"
   },
   "itaewon pocha": {
     "tier": "open",
@@ -15193,7 +15186,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:30.518Z"
+    "checked_date": "2026-12-08T16:02:25.702Z"
   },
   "nonna beppa": {
     "tier": "open",
@@ -15218,7 +15211,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:35.675Z"
+    "checked_date": "2026-12-08T16:02:31.471Z"
   },
   "butcher and banker steakhouse": {
     "tier": "open",
@@ -15296,7 +15289,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:35.461Z"
+    "checked_date": "2026-12-08T16:02:31.466Z"
   },
   "the tuck room": {
     "tier": "booked",
@@ -15309,7 +15302,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:38.067Z",
+    "checked_date": "2026-12-08T16:02:33.035Z",
     "fully_locked": true
   },
   "massawa - ny": {
@@ -15336,7 +15329,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:26.944Z"
+    "checked_date": "2026-12-08T16:04:34.161Z"
   },
   "nando's": {
     "tier": "open",
@@ -15362,7 +15355,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:43.958Z"
+    "checked_date": "2026-12-08T16:02:40.959Z"
   },
   "tea and tattle": {
     "tier": "limited",
@@ -15385,7 +15378,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:47.847Z"
+    "checked_date": "2026-12-08T16:02:45.446Z"
   },
   "forno grill": {
     "tier": "open",
@@ -15437,7 +15430,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:50.671Z"
+    "checked_date": "2026-12-08T16:02:47.716Z"
   },
   "mole mexican restaurant & tequileria": {
     "tier": "open",
@@ -15462,7 +15455,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:55.966Z"
+    "checked_date": "2026-12-08T16:02:53.713Z"
   },
   "eli's table restaurant": {
     "tier": "open",
@@ -15486,7 +15479,7 @@
       "5:15 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:02.184Z"
+    "checked_date": "2026-12-08T16:02:57.864Z"
   },
   "the ruby": {
     "tier": "open",
@@ -15512,7 +15505,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:04.805Z"
+    "checked_date": "2026-12-08T16:03:00.983Z"
   },
   "next door by wegmans": {
     "tier": "open",
@@ -15538,7 +15531,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:04.800Z"
+    "checked_date": "2026-12-08T16:03:00.545Z"
   },
   "tarallucci e vino - nomad": {
     "tier": "open",
@@ -15563,7 +15556,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:26.777Z"
+    "checked_date": "2026-12-08T16:04:33.630Z"
   },
   "tiberias": {
     "tier": "open",
@@ -15589,7 +15582,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:07.954Z"
+    "checked_date": "2026-12-08T16:03:03.962Z"
   },
   "scandinavia house": {
     "tier": "limited",
@@ -15610,7 +15603,7 @@
       "8:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:11.207Z"
+    "checked_date": "2026-12-08T16:03:06.596Z"
   },
   "red oyster usa": {
     "tier": "open",
@@ -15634,7 +15627,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:11.096Z"
+    "checked_date": "2026-12-08T16:03:06.600Z"
   },
   "locanda verde hudson yards": {
     "tier": "open",
@@ -15686,7 +15679,7 @@
       "11:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:13.027Z"
+    "checked_date": "2026-12-08T16:03:08.185Z"
   },
   "mangetsu sushi": {
     "tier": "open",
@@ -15711,7 +15704,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:17.416Z"
+    "checked_date": "2026-12-08T16:03:12.935Z"
   },
   "rt 60": {
     "tier": "open",
@@ -15835,7 +15828,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:49.701Z"
+    "checked_date": "2026-12-08T16:03:43.439Z"
   },
   "clove indian restaurant & bar": {
     "tier": "open",
@@ -15861,7 +15854,7 @@
       "10:15 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:54.389Z"
+    "checked_date": "2026-12-08T16:03:48.010Z"
   },
   "em vietnamese restaurant": {
     "tier": "open",
@@ -15885,7 +15878,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:02.996Z"
+    "checked_date": "2026-12-08T16:03:55.642Z"
   },
   "chi restaurant and bar": {
     "tier": "open",
@@ -15911,7 +15904,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:07.715Z"
+    "checked_date": "2026-12-08T16:04:00.589Z"
   },
   "le district bar & bistro": {
     "tier": "booked",
@@ -15924,7 +15917,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:06.366Z",
+    "checked_date": "2026-12-08T16:03:59.232Z",
     "fully_locked": true
   },
   "hui": {
@@ -15965,7 +15958,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:09.810Z"
+    "checked_date": "2026-12-08T16:04:02.719Z"
   },
   "hwaro nyc times square": {
     "tier": "limited",
@@ -15989,7 +15982,7 @@
       "6:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:12.430Z"
+    "checked_date": "2026-12-08T16:04:06.365Z"
   },
   "lumo ombro": {
     "tier": "open",
@@ -16015,7 +16008,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:16.420Z"
+    "checked_date": "2026-12-08T16:04:10.366Z"
   },
   "giardino d'oro": {
     "tier": "open",
@@ -16039,7 +16032,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:16.688Z"
+    "checked_date": "2026-12-08T16:04:10.567Z"
   },
   "art soho": {
     "tier": "open",
@@ -16175,7 +16168,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:26.810Z"
+    "checked_date": "2026-12-08T16:04:33.635Z"
   },
   "cafe luxembourg": {
     "tier": "open",
@@ -16282,7 +16275,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:28.529Z"
+    "checked_date": "2026-12-08T16:04:37.298Z"
   },
   "hasalon - nyc": {
     "tier": "open",
@@ -16308,7 +16301,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:28.757Z"
+    "checked_date": "2026-12-08T16:04:35.912Z"
   },
   "ánimo!": {
     "tier": "open",
@@ -16334,7 +16327,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:31.306Z"
+    "checked_date": "2026-12-08T16:04:39.389Z"
   },
   "noi due cafe": {
     "tier": "open",
@@ -16360,7 +16353,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:33.476Z"
+    "checked_date": "2026-12-08T16:04:40.787Z"
   },
   "chop chop": {
     "tier": "open",
@@ -16385,7 +16378,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:35.802Z"
+    "checked_date": "2026-12-08T16:04:45.428Z"
   },
   "sahara mediterranean grill": {
     "tier": "unknown",
@@ -16421,7 +16414,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:59.065Z"
+    "checked_date": "2026-12-08T16:03:53.251Z"
   },
   "café mars": {
     "tier": "open",
@@ -16457,7 +16450,7 @@
     "has_early": true,
     "has_prime": true,
     "has_late": true,
-    "dinner_slots": 12,
+    "dinner_slots": 13,
     "sample_times": [
       "5:30 PM",
       "6:00 PM",
@@ -16473,7 +16466,7 @@
       "11:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:09.945Z"
+    "checked_date": "2026-12-08T16:00:07.633Z"
   },
   "meju": {
     "tier": "limited",
@@ -16496,7 +16489,7 @@
       "6:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:10.019Z"
+    "checked_date": "2026-12-08T16:00:07.814Z"
   },
   "kaizen nyc": {
     "tier": "open",
@@ -16535,7 +16528,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:09.696Z",
+    "checked_date": "2026-12-08T16:00:07.484Z",
     "fully_locked": true
   },
   "café spaghetti": {
@@ -16605,7 +16598,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:28.165Z"
+    "checked_date": "2026-12-08T16:04:35.422Z"
   },
   "cactus shop": {
     "tier": "open",
@@ -16615,7 +16608,7 @@
     "has_early": true,
     "has_prime": true,
     "has_late": true,
-    "dinner_slots": 13,
+    "dinner_slots": 14,
     "sample_times": [
       "5:00 PM",
       "5:30 PM",
@@ -16631,7 +16624,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:27.009Z"
+    "checked_date": "2026-12-08T16:00:23.568Z"
   },
   "dept of culture": {
     "tier": "limited",
@@ -16651,7 +16644,7 @@
       "8:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:28.279Z"
+    "checked_date": "2026-12-08T16:00:25.335Z"
   },
   "lebanese eatery": {
     "tier": "open",
@@ -16675,7 +16668,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:36.785Z"
+    "checked_date": "2026-12-08T16:03:31.871Z"
   },
   "bk9": {
     "tier": "open",
@@ -16701,7 +16694,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:49.927Z"
+    "checked_date": "2026-12-08T16:00:46.423Z"
   },
   "claw daddy’s": {
     "tier": "booked",
@@ -16714,7 +16707,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:52.002Z",
+    "checked_date": "2026-12-08T16:00:47.934Z",
     "fully_locked": true
   },
   "concrete shoals": {
@@ -16738,7 +16731,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:43.961Z"
+    "checked_date": "2026-12-08T16:03:38.647Z"
   },
   "one more charm": {
     "tier": "open",
@@ -16763,7 +16756,7 @@
       "9:45 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:24.895Z"
+    "checked_date": "2026-12-08T16:01:22.616Z"
   },
   "wonder pig kbbq": {
     "tier": "open",
@@ -16789,7 +16782,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:26.244Z"
+    "checked_date": "2026-12-08T16:01:24.083Z"
   },
   "bang bang bangkok": {
     "tier": "booked",
@@ -16802,7 +16795,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:45.436Z",
+    "checked_date": "2026-12-08T16:01:41.944Z",
     "fully_locked": true
   },
   "puerta del alma": {
@@ -16816,7 +16809,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:59.061Z",
+    "checked_date": "2026-12-08T16:01:53.841Z",
     "fully_locked": true
   },
   "schnitzel haus": {
@@ -16843,7 +16836,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:02.094Z"
+    "checked_date": "2026-12-08T16:01:57.384Z"
   },
   "ani ramen - jersey city": {
     "tier": "open",
@@ -16869,7 +16862,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:10.952Z"
+    "checked_date": "2026-12-08T16:02:06.295Z"
   },
   "bricklane curry house - jersey city": {
     "tier": "open",
@@ -16895,7 +16888,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:10.875Z"
+    "checked_date": "2026-12-08T16:02:05.332Z"
   },
   "jiang nan - flushing": {
     "tier": "open",
@@ -16921,7 +16914,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:18.742Z"
+    "checked_date": "2026-12-08T16:02:12.190Z"
   },
   "otway": {
     "tier": "open",
@@ -16946,7 +16939,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:20.897Z"
+    "checked_date": "2026-12-08T16:02:14.237Z"
   },
   "sushi katsuei brooklyn": {
     "tier": "open",
@@ -16970,7 +16963,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:22.695Z"
+    "checked_date": "2026-12-08T16:02:15.927Z"
   },
   "takumen": {
     "tier": "open",
@@ -16995,7 +16988,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:23.142Z"
+    "checked_date": "2026-12-08T16:02:16.787Z"
   },
   "juqi": {
     "tier": "open",
@@ -17021,7 +17014,7 @@
       "5:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:38.618Z"
+    "checked_date": "2026-12-08T16:02:34.088Z"
   },
   "best western": {
     "tier": "open",
@@ -17047,7 +17040,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:41.041Z"
+    "checked_date": "2026-12-08T16:02:36.307Z"
   },
   "kyuramen - park slope": {
     "tier": "open",
@@ -17073,7 +17066,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:40.510Z"
+    "checked_date": "2026-12-08T16:02:35.677Z"
   },
   "medusa the greek": {
     "tier": "open",
@@ -17121,10 +17114,10 @@
       "8:45 PM",
       "9:15 PM",
       "9:30 PM",
-      "6:00 PM"
+      "5:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:16.602Z"
+    "checked_date": "2026-12-08T16:03:12.895Z"
   },
   "han dynasty long island city": {
     "tier": "booked",
@@ -17137,7 +17130,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:18.509Z",
+    "checked_date": "2026-12-08T16:03:14.110Z",
     "fully_locked": true
   },
   "camellia family": {
@@ -17163,7 +17156,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:26.580Z"
+    "checked_date": "2026-12-08T16:03:24.221Z"
   },
   "dani's": {
     "tier": "open",
@@ -17188,7 +17181,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:25.409Z"
+    "checked_date": "2026-12-08T16:03:23.117Z"
   },
   "desi kabab & curry": {
     "tier": "open",
@@ -17198,7 +17191,7 @@
     "has_early": true,
     "has_prime": true,
     "has_late": true,
-    "dinner_slots": 14,
+    "dinner_slots": 13,
     "sample_times": [
       "5:00 PM",
       "5:30 PM",
@@ -17214,7 +17207,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:25.053Z"
+    "checked_date": "2026-12-08T16:03:23.888Z"
   },
   "eat italian": {
     "tier": "open",
@@ -17240,7 +17233,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:26.009Z"
+    "checked_date": "2026-12-08T16:03:23.433Z"
   },
   "ee lang": {
     "tier": "booked",
@@ -17253,7 +17246,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:29.187Z",
+    "checked_date": "2026-12-08T16:03:26.593Z",
     "fully_locked": true
   },
   "kafe": {
@@ -17280,7 +17273,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:33.727Z"
+    "checked_date": "2026-12-08T16:03:29.672Z"
   },
   "kutty": {
     "tier": "open",
@@ -17305,7 +17298,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:30.030Z"
+    "checked_date": "2026-12-08T16:03:27.564Z"
   },
   "kyo": {
     "tier": "booked",
@@ -17318,7 +17311,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:35.214Z",
+    "checked_date": "2026-12-08T16:03:31.234Z",
     "fully_locked": true
   },
   "meze": {
@@ -17345,7 +17338,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:35.739Z"
+    "checked_date": "2026-12-08T16:03:31.600Z"
   },
   "saikai ramen": {
     "tier": "open",
@@ -17371,7 +17364,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:38.881Z"
+    "checked_date": "2026-12-08T16:03:33.855Z"
   },
   "sunny's": {
     "tier": "open",
@@ -17396,7 +17389,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:40.792Z"
+    "checked_date": "2026-12-08T16:03:36.484Z"
   },
   "teppyaki": {
     "tier": "open",
@@ -17422,7 +17415,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:42.027Z"
+    "checked_date": "2026-12-08T16:03:37.020Z"
   },
   "trattoria l'incontro": {
     "tier": "open",
@@ -17447,7 +17440,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:51.284Z"
+    "checked_date": "2026-12-08T16:03:46.004Z"
   },
   "shaking crab - brooklyn": {
     "tier": "open",
@@ -17473,7 +17466,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:59.413Z"
+    "checked_date": "2026-12-08T16:03:53.773Z"
   },
   "royal queen": {
     "tier": "open",
@@ -17499,7 +17492,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:59.104Z"
+    "checked_date": "2026-12-08T16:03:53.304Z"
   },
   "ann & tony's": {
     "tier": "open",
@@ -17525,7 +17518,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:00.374Z"
+    "checked_date": "2026-12-08T16:03:53.877Z"
   },
   "bettie's restaurant": {
     "tier": "open",
@@ -17551,7 +17544,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:01.945Z"
+    "checked_date": "2026-12-08T16:03:55.356Z"
   },
   "frida tacos": {
     "tier": "open",
@@ -17577,7 +17570,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:03.250Z"
+    "checked_date": "2026-12-08T16:03:55.890Z"
   },
   "mayahuel bar & restaurant": {
     "tier": "open",
@@ -17603,7 +17596,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:07.323Z"
+    "checked_date": "2026-12-08T16:04:00.591Z"
   },
   "red hook tavern": {
     "tier": "open",
@@ -17655,7 +17648,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:16.102Z"
+    "checked_date": "2026-12-08T16:04:10.560Z"
   },
   "two tigers": {
     "tier": "open",
@@ -17681,7 +17674,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:16.375Z"
+    "checked_date": "2026-12-08T16:04:10.561Z"
   },
   "la'mode bk": {
     "tier": "open",
@@ -17707,7 +17700,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:26.231Z"
+    "checked_date": "2026-12-08T16:04:33.220Z"
   },
   "beijing hot pot 京门铜火锅": {
     "tier": "open",
@@ -17733,7 +17726,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:29.224Z"
+    "checked_date": "2026-12-08T16:04:36.517Z"
   },
   "driftaway coffee tasting room": {
     "tier": "limited",
@@ -17748,7 +17741,7 @@
       "6:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:30.438Z"
+    "checked_date": "2026-12-08T16:04:38.560Z"
   },
   "glatt a la carte": {
     "tier": "open",
@@ -17773,7 +17766,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:31.492Z"
+    "checked_date": "2026-12-08T16:04:39.678Z"
   },
   "table 40": {
     "tier": "open",
@@ -17799,7 +17792,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:36.085Z"
+    "checked_date": "2026-12-08T16:04:45.441Z"
   },
   "yakar kosher steakhouse": {
     "tier": "open",
@@ -17851,7 +17844,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:35.501Z"
+    "checked_date": "2026-12-08T16:04:44.702Z"
   },
   "crown heights butcher": {
     "tier": "open",
@@ -17877,7 +17870,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:34.805Z"
+    "checked_date": "2026-12-08T16:04:44.646Z"
   },
   "cucina modern kitchen": {
     "tier": "open",
@@ -17902,7 +17895,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:37.715Z"
+    "checked_date": "2026-12-08T16:04:47.608Z"
   },
   "carmine's - 44th street": {
     "tier": "open",
@@ -17952,7 +17945,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:10.884Z"
+    "checked_date": "2026-12-08T16:00:08.877Z"
   },
   "1885 grill": {
     "tier": "open",
@@ -17978,7 +17971,7 @@
       "10:45 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:07.201Z"
+    "checked_date": "2026-12-08T16:00:05.936Z"
   },
   "ha's đặc biệt": {
     "tier": "booked",
@@ -18069,7 +18062,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:15.242Z"
+    "checked_date": "2026-12-08T16:00:13.391Z"
   },
   "southern spice": {
     "tier": "open",
@@ -18094,7 +18087,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:35.138Z"
+    "checked_date": "2026-12-08T16:00:33.319Z"
   },
   "avra 48th street": {
     "tier": "open",
@@ -18120,7 +18113,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:39.660Z"
+    "checked_date": "2026-12-08T16:00:39.263Z"
   },
   "antique garage tribeca": {
     "tier": "open",
@@ -18146,7 +18139,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:46.930Z"
+    "checked_date": "2026-12-08T16:00:43.985Z"
   },
   "ayada thai restaurant": {
     "tier": "limited",
@@ -18169,7 +18162,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:47.663Z"
+    "checked_date": "2026-12-08T16:00:43.983Z"
   },
   "rare chelsea": {
     "tier": "open",
@@ -18195,7 +18188,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:45.121Z"
+    "checked_date": "2026-12-08T16:00:42.056Z"
   },
   "crab house seafood all you can eat": {
     "tier": "booked",
@@ -18208,7 +18201,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:51.858Z",
+    "checked_date": "2026-12-08T16:00:47.701Z",
     "fully_locked": true
   },
   "bg - bergdorf goodman": {
@@ -18228,7 +18221,7 @@
       "7:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:49.346Z"
+    "checked_date": "2026-12-08T16:00:45.557Z"
   },
   "cecconi's mayfair": {
     "tier": "open",
@@ -18254,7 +18247,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:52.849Z"
+    "checked_date": "2026-12-08T16:00:48.804Z"
   },
   "el patron mexican grill": {
     "tier": "open",
@@ -18280,7 +18273,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:55.939Z"
+    "checked_date": "2026-12-08T16:00:51.142Z"
   },
   "el coyote restaurant": {
     "tier": "open",
@@ -18306,7 +18299,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:55.486Z"
+    "checked_date": "2026-12-08T16:00:51.660Z"
   },
   "don giovanni ristorante": {
     "tier": "open",
@@ -18331,7 +18324,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:55.359Z"
+    "checked_date": "2026-12-08T16:00:51.074Z"
   },
   "gina la fornarina": {
     "tier": "open",
@@ -18356,7 +18349,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:01.389Z"
+    "checked_date": "2026-12-08T16:00:56.618Z"
   },
   "famous sichuan": {
     "tier": "open",
@@ -18382,7 +18375,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:58.083Z"
+    "checked_date": "2026-12-08T16:00:54.026Z"
   },
   "giovanni restaurant": {
     "tier": "open",
@@ -18407,7 +18400,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:01.116Z"
+    "checked_date": "2026-12-08T16:00:56.566Z"
   },
   "noches de colombia": {
     "tier": "open",
@@ -18433,7 +18426,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:06.614Z"
+    "checked_date": "2026-12-08T16:01:01.582Z"
   },
   "hibachi express": {
     "tier": "booked",
@@ -18446,7 +18439,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:00.547Z",
+    "checked_date": "2026-12-08T16:00:56.038Z",
     "fully_locked": true
   },
   "famili": {
@@ -18471,7 +18464,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:06.557Z"
+    "checked_date": "2026-12-08T16:01:01.058Z"
   },
   "one star": {
     "tier": "open",
@@ -18495,7 +18488,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:08.943Z"
+    "checked_date": "2026-12-08T16:01:03.918Z"
   },
   "turntable chicken & rock": {
     "tier": "open",
@@ -18521,7 +18514,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:19.592Z"
+    "checked_date": "2026-12-08T16:01:17.138Z"
   },
   "press room": {
     "tier": "limited",
@@ -18546,7 +18539,7 @@
       "11:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:16.934Z"
+    "checked_date": "2026-12-08T16:01:14.388Z"
   },
   "geisha asian fusion": {
     "tier": "open",
@@ -18572,7 +18565,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:30.260Z"
+    "checked_date": "2026-12-08T16:01:27.503Z"
   },
   "geisha japanese grill": {
     "tier": "open",
@@ -18598,7 +18591,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:29.661Z"
+    "checked_date": "2026-12-08T16:01:27.718Z"
   },
   "mictlan mexico": {
     "tier": "open",
@@ -18624,7 +18617,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:26.937Z"
+    "checked_date": "2026-12-08T16:01:25.476Z"
   },
   "our new place": {
     "tier": "open",
@@ -18650,7 +18643,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:31.516Z"
+    "checked_date": "2026-12-08T16:01:28.026Z"
   },
   "harlemite peruvian cuisine": {
     "tier": "open",
@@ -18675,7 +18668,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:36.269Z"
+    "checked_date": "2026-12-08T16:01:32.026Z"
   },
   "curry house": {
     "tier": "open",
@@ -18701,7 +18694,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:34.714Z"
+    "checked_date": "2026-12-08T16:01:30.415Z"
   },
   "gotham burger social club": {
     "tier": "open",
@@ -18726,7 +18719,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:40.958Z"
+    "checked_date": "2026-12-08T16:01:36.681Z"
   },
   "gotham restaurants llc": {
     "tier": "open",
@@ -18751,7 +18744,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:41.184Z"
+    "checked_date": "2026-12-08T16:01:36.575Z"
   },
   "go sushi": {
     "tier": "open",
@@ -18761,7 +18754,7 @@
     "has_early": true,
     "has_prime": true,
     "has_late": true,
-    "dinner_slots": 14,
+    "dinner_slots": 13,
     "sample_times": [
       "5:00 PM",
       "5:30 PM",
@@ -18777,7 +18770,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:55.075Z"
+    "checked_date": "2026-12-08T16:01:50.225Z"
   },
   "arianas cucina": {
     "tier": "open",
@@ -18802,7 +18795,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:00.370Z"
+    "checked_date": "2026-12-08T16:01:54.240Z"
   },
   "n/a": {
     "tier": "open",
@@ -18827,7 +18820,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:55.718Z"
+    "checked_date": "2026-12-08T16:01:50.046Z"
   },
   "ming men": {
     "tier": "open",
@@ -18852,7 +18845,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:00.332Z"
+    "checked_date": "2026-12-08T16:01:54.760Z"
   },
   "ki sushi": {
     "tier": "open",
@@ -18878,7 +18871,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:02.138Z"
+    "checked_date": "2026-12-08T16:01:56.864Z"
   },
   "golden thai": {
     "tier": "open",
@@ -18904,7 +18897,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:06.614Z"
+    "checked_date": "2026-12-08T16:02:01.911Z"
   },
   "dim sum palace": {
     "tier": "limited",
@@ -18919,7 +18912,7 @@
       "11:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:03.984Z"
+    "checked_date": "2026-12-08T16:01:59.162Z"
   },
   "club please": {
     "tier": "booked",
@@ -18932,7 +18925,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:13.946Z",
+    "checked_date": "2026-12-08T16:02:07.147Z",
     "fully_locked": true
   },
   "hiroshi japanese asian fusion": {
@@ -18946,7 +18939,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:15.885Z",
+    "checked_date": "2026-12-08T16:02:09.644Z",
     "fully_locked": true
   },
   "olivia's": {
@@ -18973,7 +18966,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:17.732Z"
+    "checked_date": "2026-12-08T16:02:11.545Z"
   },
   "sora": {
     "tier": "open",
@@ -18999,7 +18992,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:20.261Z"
+    "checked_date": "2026-12-08T16:02:13.636Z"
   },
   "tillie's x wsa": {
     "tier": "open",
@@ -19025,7 +19018,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:26.018Z"
+    "checked_date": "2026-12-08T16:02:21.505Z"
   },
   "southern charm restaurant": {
     "tier": "open",
@@ -19051,7 +19044,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:27.760Z"
+    "checked_date": "2026-12-08T16:02:23.114Z"
   },
   "thailicious": {
     "tier": "open",
@@ -19077,7 +19070,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:30.839Z"
+    "checked_date": "2026-12-08T16:02:26.230Z"
   },
   "the best sichuan": {
     "tier": "open",
@@ -19103,7 +19096,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:30.369Z"
+    "checked_date": "2026-12-08T16:02:25.702Z"
   },
   "ayat": {
     "tier": "open",
@@ -19128,7 +19121,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:33.349Z"
+    "checked_date": "2026-12-08T16:02:29.437Z"
   },
   "the butcher and bottle": {
     "tier": "open",
@@ -19180,7 +19173,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:35.598Z"
+    "checked_date": "2026-12-08T16:02:31.480Z"
   },
   "pollen street social": {
     "tier": "booked",
@@ -19193,7 +19186,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:31.914Z",
+    "checked_date": "2026-12-08T16:02:27.025Z",
     "fully_locked": true
   },
   "anand indian cuisine": {
@@ -19219,7 +19212,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:42.781Z"
+    "checked_date": "2026-12-08T16:02:38.577Z"
   },
   "agave": {
     "tier": "open",
@@ -19245,7 +19238,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:35.446Z"
+    "checked_date": "2026-12-08T16:02:31.115Z"
   },
   "rickard ridge bbq": {
     "tier": "limited",
@@ -19290,7 +19283,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:55.065Z"
+    "checked_date": "2026-12-08T16:02:52.689Z"
   },
   "spice 55 thai & sushi": {
     "tier": "open",
@@ -19316,7 +19309,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:48.658Z"
+    "checked_date": "2026-12-08T16:02:45.614Z"
   },
   "the spice of life": {
     "tier": "open",
@@ -19342,7 +19335,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:02:48.227Z"
+    "checked_date": "2026-12-08T16:02:46.341Z"
   },
   "kawa sushi": {
     "tier": "open",
@@ -19368,7 +19361,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:07.619Z"
+    "checked_date": "2026-12-08T16:03:03.610Z"
   },
   "simply noodles": {
     "tier": "open",
@@ -19393,7 +19386,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:13.709Z"
+    "checked_date": "2026-12-08T16:03:09.051Z"
   },
   "el toro mexican grill": {
     "tier": "open",
@@ -19419,7 +19412,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:06.458Z"
+    "checked_date": "2026-12-08T16:03:02.183Z"
   },
   "100 fun": {
     "tier": "open",
@@ -19445,7 +19438,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:22.116Z"
+    "checked_date": "2026-12-08T16:03:17.632Z"
   },
   "clove": {
     "tier": "open",
@@ -19471,7 +19464,7 @@
       "10:15 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:17.032Z"
+    "checked_date": "2026-12-08T16:03:12.936Z"
   },
   "pierres": {
     "tier": "open",
@@ -19497,7 +19490,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:23.312Z"
+    "checked_date": "2026-12-08T16:03:17.074Z"
   },
   "new miyabi": {
     "tier": "open",
@@ -19523,7 +19516,7 @@
       "5:15 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:39.241Z"
+    "checked_date": "2026-12-08T16:03:33.854Z"
   },
   "baht": {
     "tier": "open",
@@ -19549,7 +19542,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:21.690Z"
+    "checked_date": "2026-12-08T16:03:17.076Z"
   },
   "filipiniana": {
     "tier": "open",
@@ -19575,7 +19568,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:30.686Z"
+    "checked_date": "2026-12-08T16:03:27.853Z"
   },
   "sizzling squid": {
     "tier": "open",
@@ -19601,7 +19594,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:41.062Z"
+    "checked_date": "2026-12-08T16:03:37.020Z"
   },
   "bar": {
     "tier": "open",
@@ -19625,7 +19618,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:45.701Z"
+    "checked_date": "2026-12-08T16:03:39.960Z"
   },
   "the goat": {
     "tier": "limited",
@@ -19648,7 +19641,7 @@
       "9:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:41.705Z"
+    "checked_date": "2026-12-08T16:03:37.019Z"
   },
   "edo": {
     "tier": "booked",
@@ -19688,7 +19681,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:57.228Z"
+    "checked_date": "2026-12-08T16:03:51.198Z"
   },
   "5ive spice les": {
     "tier": "open",
@@ -19714,7 +19707,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:55.417Z"
+    "checked_date": "2026-12-08T16:03:49.417Z"
   },
   "yemen cafe": {
     "tier": "open",
@@ -19739,7 +19732,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:57.802Z"
+    "checked_date": "2026-12-08T16:03:51.161Z"
   },
   "don patron bar & grill": {
     "tier": "open",
@@ -19765,7 +19758,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:02.628Z"
+    "checked_date": "2026-12-08T16:03:56.018Z"
   },
   "sushi by bou ani ramen": {
     "tier": "open",
@@ -19790,7 +19783,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:57.058Z"
+    "checked_date": "2026-12-08T16:03:50.937Z"
   },
   "golden dove": {
     "tier": "open",
@@ -19815,7 +19808,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:05.181Z"
+    "checked_date": "2026-12-08T16:03:58.494Z"
   },
   "little sheep hot pot & bar": {
     "tier": "open",
@@ -19841,7 +19834,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:07.714Z"
+    "checked_date": "2026-12-08T16:04:01.115Z"
   },
   "the great indian kitchen": {
     "tier": "open",
@@ -19866,7 +19859,7 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:10.042Z"
+    "checked_date": "2026-12-08T16:04:03.835Z"
   },
   "bar kabawa": {
     "tier": "open",
@@ -19917,7 +19910,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:12.466Z"
+    "checked_date": "2026-12-08T16:04:06.641Z"
   },
   "broadway comedy club": {
     "tier": "open",
@@ -19943,7 +19936,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:24.499Z"
+    "checked_date": "2026-12-08T16:04:31.523Z"
   },
   "vegan grill": {
     "tier": "open",
@@ -19969,7 +19962,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:32.009Z"
+    "checked_date": "2026-12-08T16:04:43.064Z"
   },
   "tempura nyc": {
     "tier": "limited",
@@ -19991,7 +19984,7 @@
       "8:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:34.979Z"
+    "checked_date": "2026-12-08T16:04:44.476Z"
   },
   "raku midtown": {
     "tier": "open",
@@ -20015,7 +20008,7 @@
       "9:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:00:22.288Z"
+    "checked_date": "2026-12-08T16:00:19.866Z"
   },
   "massara": {
     "tier": "booked",
@@ -20028,7 +20021,7 @@
     "dinner_slots": 0,
     "sample_times": [],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:01:43.013Z",
+    "checked_date": "2026-12-08T16:01:39.166Z",
     "fully_locked": true
   },
   "casa la femme": {
@@ -20055,7 +20048,7 @@
       "10:30 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:03:18.959Z"
+    "checked_date": "2026-12-08T16:03:14.458Z"
   },
   "lazzara's pizza cafe": {
     "tier": "open",
@@ -20080,6 +20073,6 @@
       "10:00 PM"
     ],
     "platform": "google_reserve",
-    "checked_date": "2026-12-07T16:04:29.220Z"
+    "checked_date": "2026-12-08T16:04:35.878Z"
   }
 }
