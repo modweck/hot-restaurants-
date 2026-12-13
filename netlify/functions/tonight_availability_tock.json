@@ -1,20 +1,8 @@
 {
   "atomix": {
-    "tier": "booked",
-    "dinner_slots": 0,
-    "early": "booked",
-    "prime": "booked",
-    "late": "booked",
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 425,
-    "open_today": true,
-    "hours": {
-      "open": "5:30 PM",
-      "close": "11:00 PM"
-    },
-    "checked_date": "2026-12-12T15:30:15.429Z",
-    "fully_locked": true
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "jungsik": {
     "tier": "tasting_menu",
@@ -30,7 +18,7 @@
       "open": "5:00 PM",
       "close": "9:30 PM"
     },
-    "checked_date": "2026-12-12T15:30:24.334Z"
+    "checked_date": "2026-12-13T15:32:07.354Z"
   },
   "frevo": {
     "tier": "tasting_menu",
@@ -46,296 +34,92 @@
       "open": "5:30 PM",
       "close": "11:30 PM"
     },
-    "checked_date": "2026-12-12T15:30:32.776Z"
+    "checked_date": "2026-12-13T15:32:24.380Z"
   },
   "per se": {
-    "tier": "booked",
-    "dinner_slots": 0,
-    "early": "booked",
-    "prime": "booked",
-    "late": "booked",
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 200,
-    "open_today": true,
-    "hours": {
-      "open": "4:30 PM",
-      "close": "9:00 PM"
-    },
-    "checked_date": "2026-12-12T15:30:45.293Z",
-    "opens_in": 3
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "atera": {
-    "tier": "tasting_menu",
-    "dinner_slots": 6,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 200,
-    "open_today": true,
-    "hours": {
-      "open": "5:00 PM",
-      "close": "11:00 PM"
-    },
-    "checked_date": "2026-12-12T15:30:56.190Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "icca": {
-    "tier": "tasting_menu",
-    "dinner_slots": 8,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 195,
-    "open_today": true,
-    "hours": {
-      "open": "5:30 PM",
-      "close": "12:00 AM"
-    },
-    "checked_date": "2026-12-12T15:31:06.721Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "expat": {
     "tier": "unknown",
     "platform": "tock",
-    "error": "404"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "duane park": {
-    "tier": "open",
-    "dinner_slots": 28,
-    "early": "available",
-    "prime": "available",
-    "late": "available",
-    "sample_times": [
-      "5:00 PM",
-      "5:15 PM",
-      "5:30 PM",
-      "5:45 PM",
-      "6:00 PM",
-      "6:15 PM",
-      "6:30 PM",
-      "6:45 PM",
-      "7:00 PM",
-      "7:15 PM"
-    ],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": null,
-    "open_today": true,
-    "hours": {
-      "open": "5:00 PM",
-      "close": "1:00 AM"
-    },
-    "checked_date": "2026-12-12T15:31:31.153Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "ahgassi gopchang korean bbq": {
-    "tier": "tasting_menu",
-    "dinner_slots": 4,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 72,
-    "open_today": true,
-    "hours": {
-      "open": "11:00 AM",
-      "close": "12:00 AM"
-    },
-    "checked_date": "2026-12-12T15:31:41.251Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "diwine": {
-    "tier": "open",
-    "dinner_slots": 28,
-    "early": "available",
-    "prime": "available",
-    "late": "available",
-    "sample_times": [
-      "5:00 PM",
-      "5:15 PM",
-      "5:30 PM",
-      "5:45 PM",
-      "6:00 PM",
-      "6:15 PM",
-      "6:30 PM",
-      "6:45 PM",
-      "7:00 PM",
-      "7:15 PM"
-    ],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": null,
-    "open_today": true,
-    "hours": {
-      "open": "5:00 PM",
-      "close": "12:00 AM"
-    },
-    "checked_date": "2026-12-12T15:31:56.873Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "dubrovnik restaurant": {
-    "tier": "open",
-    "dinner_slots": 23,
-    "early": "available",
-    "prime": "available",
-    "late": "available",
-    "sample_times": [
-      "5:00 PM",
-      "5:15 PM",
-      "5:30 PM",
-      "5:45 PM",
-      "6:00 PM",
-      "6:15 PM",
-      "6:30 PM",
-      "6:45 PM",
-      "7:00 PM",
-      "7:15 PM"
-    ],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": null,
-    "open_today": true,
-    "hours": {
-      "open": "11:00 AM",
-      "close": "10:00 PM"
-    },
-    "checked_date": "2026-12-12T15:32:14.908Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "loreley beer garden": {
-    "tier": "open",
-    "dinner_slots": 28,
-    "early": "available",
-    "prime": "available",
-    "late": "available",
-    "sample_times": [
-      "5:00 PM",
-      "5:15 PM",
-      "5:30 PM",
-      "5:45 PM",
-      "6:00 PM",
-      "6:15 PM",
-      "6:30 PM",
-      "6:45 PM",
-      "7:00 PM",
-      "7:15 PM"
-    ],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": null,
-    "open_today": true,
-    "hours": {
-      "open": "12:00 PM",
-      "close": "3:45 AM"
-    },
-    "checked_date": "2026-12-12T15:32:30.013Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "chef guo - 小国宴": {
-    "tier": "tasting_menu",
-    "dinner_slots": 3,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 399,
-    "open_today": true,
-    "hours": {
-      "open": "5:30 PM",
-      "close": "11:30 PM"
-    },
-    "checked_date": "2026-12-12T15:32:39.959Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "the roosevelt": {
-    "tier": "tasting_menu",
-    "dinner_slots": 5,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 25,
-    "open_today": true,
-    "hours": {
-      "open": "5:00 PM",
-      "close": "10:00 PM"
-    },
-    "checked_date": "2026-12-12T15:32:51.682Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "puertas": {
-    "tier": "limited",
-    "dinner_slots": 3,
-    "early": "limited",
-    "prime": "limited",
-    "late": "limited",
-    "sample_times": [
-      "5:30 PM",
-      "7:30 PM",
-      "9:30 PM"
-    ],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": null,
-    "open_today": true,
-    "hours": {
-      "open": "5:30 PM",
-      "close": "9:30 PM"
-    },
-    "checked_date": "2026-12-12T15:33:03.976Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "kazunori the original hand roll bar": {
-    "tier": "tasting_menu",
-    "dinner_slots": 1,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 86,
-    "open_today": true,
-    "hours": {
-      "open": "11:30 AM",
-      "close": "11:30 PM"
-    },
-    "checked_date": "2026-12-12T15:33:15.739Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "masa": {
-    "tier": "tasting_menu",
-    "dinner_slots": 6,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 950,
-    "open_today": true,
-    "hours": {
-      "open": "12:00 PM",
-      "close": "1:00 PM"
-    },
-    "checked_date": "2026-12-12T15:33:27.762Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "sushi sho - nyc": {
     "tier": "unknown",
     "platform": "tock",
-    "error": "404"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "yoshino · new york": {
-    "tier": "tasting_menu",
-    "dinner_slots": 1,
-    "early": null,
-    "prime": null,
-    "late": null,
-    "sample_times": [],
+    "tier": "unknown",
     "platform": "tock",
-    "prepaid_price": 600,
-    "open_today": true,
-    "hours": {
-      "open": "5:30 PM",
-      "close": "10:30 PM"
-    },
-    "checked_date": "2026-12-12T15:33:50.273Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "perry street by cedric & jean-georges": {
-    "tier": "pickup_only",
+    "tier": "unknown",
     "platform": "tock",
-    "open_today": false,
-    "checked_date": "2026-12-12T15:34:02.734Z"
+    "error": "Navigation timeout of 15000 ms exceeded"
   },
   "noodlelove": {
     "tier": "pickup_only",
