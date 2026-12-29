@@ -13,7 +13,7 @@
       "open": "5:30 PM",
       "close": "11:00 PM"
     },
-    "checked_date": "2026-12-28T15:30:14.346Z",
+    "checked_date": "2026-12-29T15:30:17.104Z",
     "fully_locked": true
   },
   "jungsik": {
@@ -25,10 +25,13 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 450,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:30:23.843Z",
-    "opens_in": 3
+    "open_today": true,
+    "hours": {
+      "open": "5:00 PM",
+      "close": "9:30 PM"
+    },
+    "checked_date": "2026-12-29T15:30:27.022Z",
+    "fully_locked": true
   },
   "frevo": {
     "tier": "tasting_menu",
@@ -39,9 +42,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 150,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:30:35.267Z"
+    "open_today": true,
+    "hours": {
+      "open": "5:30 PM",
+      "close": "11:30 PM"
+    },
+    "checked_date": "2026-12-29T15:30:39.313Z"
   },
   "per se": {
     "tier": "booked",
@@ -57,7 +63,7 @@
       "open": "4:30 PM",
       "close": "9:00 PM"
     },
-    "checked_date": "2026-12-28T15:30:46.070Z",
+    "checked_date": "2026-12-29T15:30:49.737Z",
     "opens_in": 3
   },
   "atera": {
@@ -74,7 +80,7 @@
       "open": "5:00 PM",
       "close": "11:00 PM"
     },
-    "checked_date": "2026-12-28T15:30:57.244Z",
+    "checked_date": "2026-12-29T15:31:01.475Z",
     "opens_in": 3
   },
   "icca": {
@@ -86,9 +92,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 195,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:31:07.757Z"
+    "open_today": true,
+    "hours": {
+      "open": "5:30 PM",
+      "close": "12:00 AM"
+    },
+    "checked_date": "2026-12-29T15:31:10.978Z"
   },
   "expat": {
     "tier": "unknown",
@@ -117,7 +126,7 @@
     "prepaid_price": null,
     "open_today": false,
     "hours": null,
-    "checked_date": "2026-12-28T15:31:31.167Z"
+    "checked_date": "2026-12-29T15:31:36.917Z"
   },
   "ahgassi gopchang korean bbq": {
     "tier": "tasting_menu",
@@ -133,7 +142,7 @@
       "open": "11:00 AM",
       "close": "11:00 PM"
     },
-    "checked_date": "2026-12-28T15:31:42.410Z"
+    "checked_date": "2026-12-29T15:31:49.331Z"
   },
   "diwine": {
     "tier": "open",
@@ -160,7 +169,7 @@
       "open": "5:00 PM",
       "close": "12:00 AM"
     },
-    "checked_date": "2026-12-28T15:32:00.145Z"
+    "checked_date": "2026-12-29T15:32:02.575Z"
   },
   "dubrovnik restaurant": {
     "tier": "open",
@@ -187,7 +196,7 @@
       "open": "11:00 AM",
       "close": "9:00 PM"
     },
-    "checked_date": "2026-12-28T15:32:16.933Z"
+    "checked_date": "2026-12-29T15:32:20.260Z"
   },
   "loreley beer garden": {
     "tier": "open",
@@ -214,7 +223,7 @@
       "open": "12:00 PM",
       "close": "12:00 AM"
     },
-    "checked_date": "2026-12-28T15:32:33.052Z"
+    "checked_date": "2026-12-29T15:32:37.970Z"
   },
   "chef guo - 小国宴": {
     "tier": "booked",
@@ -225,9 +234,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 399,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:32:43.058Z",
+    "open_today": true,
+    "hours": {
+      "open": "5:30 PM",
+      "close": "11:30 PM"
+    },
+    "checked_date": "2026-12-29T15:32:49.129Z",
     "opens_in": 3
   },
   "the roosevelt": {
@@ -239,9 +251,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 25,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:32:55.583Z"
+    "open_today": true,
+    "hours": {
+      "open": "4:00 PM",
+      "close": "10:00 PM"
+    },
+    "checked_date": "2026-12-29T15:33:04.114Z"
   },
   "puertas": {
     "tier": "booked",
@@ -254,7 +269,7 @@
     "prepaid_price": null,
     "open_today": false,
     "hours": null,
-    "checked_date": "2026-12-28T15:33:06.869Z",
+    "checked_date": "2026-12-29T15:33:14.454Z",
     "opens_in": 3
   },
   "kazunori the original hand roll bar": {
@@ -271,7 +286,7 @@
       "open": "11:30 AM",
       "close": "11:00 PM"
     },
-    "checked_date": "2026-12-28T15:33:18.827Z"
+    "checked_date": "2026-12-29T15:33:24.739Z"
   },
   "masa": {
     "tier": "tasting_menu",
@@ -282,9 +297,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 950,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:33:30.658Z"
+    "open_today": true,
+    "hours": {
+      "open": "12:00 PM",
+      "close": "1:00 PM"
+    },
+    "checked_date": "2026-12-29T15:33:37.070Z"
   },
   "sushi sho - nyc": {
     "tier": "unknown",
@@ -305,19 +323,19 @@
       "open": "5:30 PM",
       "close": "10:30 PM"
     },
-    "checked_date": "2026-12-28T15:33:52.541Z"
+    "checked_date": "2026-12-29T15:33:57.860Z"
   },
   "perry street by cedric & jean-georges": {
     "tier": "pickup_only",
     "platform": "tock",
     "open_today": false,
-    "checked_date": "2026-12-28T15:34:01.513Z"
+    "checked_date": "2026-12-29T15:34:06.845Z"
   },
   "noodlelove": {
     "tier": "pickup_only",
     "platform": "tock",
     "open_today": false,
-    "checked_date": "2026-12-28T15:34:11.230Z"
+    "checked_date": "2026-12-29T15:34:18.549Z"
   },
   "super nice pizza": {
     "tier": "open",
@@ -344,19 +362,19 @@
       "open": "5:00 PM",
       "close": "10:00 PM"
     },
-    "checked_date": "2026-12-28T15:34:26.753Z"
+    "checked_date": "2026-12-29T15:34:33.221Z"
   },
   "la compagnie wine bar - flatiron": {
     "tier": "unknown",
     "platform": "tock",
     "open_today": true,
-    "checked_date": "2026-12-28T15:34:37.024Z"
+    "checked_date": "2026-12-29T15:34:44.119Z"
   },
   "aman new york": {
     "tier": "unknown",
     "platform": "tock",
     "open_today": false,
-    "checked_date": "2026-12-28T15:35:00.933Z"
+    "checked_date": "2026-12-29T15:35:04.992Z"
   },
   "ahgassi gopchang": {
     "tier": "tasting_menu",
@@ -372,13 +390,13 @@
       "open": "11:00 AM",
       "close": "11:00 PM"
     },
-    "checked_date": "2026-12-28T15:35:23.564Z"
+    "checked_date": "2026-12-29T15:35:25.592Z"
   },
   "jojo restaurant by jean-georges": {
     "tier": "unknown",
     "platform": "tock",
     "open_today": false,
-    "checked_date": "2026-12-28T15:35:39.838Z"
+    "checked_date": "2026-12-29T15:35:42.432Z"
   },
   "le zie trattoria": {
     "tier": "open",
@@ -405,7 +423,7 @@
       "open": "12:00 PM",
       "close": "10:00 PM"
     },
-    "checked_date": "2026-12-28T15:36:07.815Z"
+    "checked_date": "2026-12-29T15:36:10.453Z"
   },
   "bodai nyc": {
     "tier": "tasting_menu",
@@ -416,15 +434,18 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 99,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:36:19.813Z"
+    "open_today": true,
+    "hours": {
+      "open": "5:00 PM",
+      "close": "9:00 PM"
+    },
+    "checked_date": "2026-12-29T15:36:20.449Z"
   },
   "futago usa": {
     "tier": "unknown",
     "platform": "tock",
     "open_today": true,
-    "checked_date": "2026-12-28T15:36:29.970Z"
+    "checked_date": "2026-12-29T15:36:33.202Z"
   },
   "edward's": {
     "tier": "open",
@@ -451,7 +472,7 @@
       "open": "11:00 AM",
       "close": "10:00 PM"
     },
-    "checked_date": "2026-12-28T15:36:52.824Z"
+    "checked_date": "2026-12-29T15:36:59.325Z"
   },
   "cafe carlyle": {
     "tier": "booked",
@@ -462,22 +483,25 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 306,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:37:04.364Z",
+    "open_today": true,
+    "hours": {
+      "open": "6:30 PM",
+      "close": "11:00 PM"
+    },
+    "checked_date": "2026-12-29T15:37:10.813Z",
     "opens_in": 3
   },
   "la compagnie centre street": {
     "tier": "unknown",
     "platform": "tock",
     "open_today": true,
-    "checked_date": "2026-12-28T15:37:16.551Z"
+    "checked_date": "2026-12-29T15:37:21.492Z"
   },
   "the expat": {
     "tier": "pickup_only",
     "platform": "tock",
     "open_today": false,
-    "checked_date": "2026-12-28T15:37:37.487Z"
+    "checked_date": "2026-12-29T15:37:43.969Z"
   },
   "abaita": {
     "tier": "open",
@@ -504,7 +528,7 @@
       "open": "12:00 PM",
       "close": "9:00 PM"
     },
-    "checked_date": "2026-12-28T15:37:52.261Z"
+    "checked_date": "2026-12-29T15:38:02.362Z"
   },
   "polanco social": {
     "tier": "open",
@@ -528,10 +552,10 @@
     "prepaid_price": null,
     "open_today": true,
     "hours": {
-      "open": "4:00 PM",
+      "open": "5:00 PM",
       "close": "11:00 PM"
     },
-    "checked_date": "2026-12-28T15:38:06.600Z"
+    "checked_date": "2026-12-29T15:38:19.222Z"
   },
   "tomokase": {
     "tier": "tasting_menu",
@@ -544,7 +568,7 @@
     "prepaid_price": 186,
     "open_today": false,
     "hours": null,
-    "checked_date": "2026-12-28T15:38:18.094Z"
+    "checked_date": "2026-12-29T15:38:32.179Z"
   },
   "kazunori - greenwich village": {
     "tier": "tasting_menu",
@@ -560,7 +584,7 @@
       "open": "11:30 AM",
       "close": "11:00 PM"
     },
-    "checked_date": "2026-12-28T15:38:27.790Z"
+    "checked_date": "2026-12-29T15:38:43.181Z"
   },
   "chef guo nyc": {
     "tier": "booked",
@@ -571,9 +595,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 399,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:38:38.879Z",
+    "open_today": true,
+    "hours": {
+      "open": "5:30 PM",
+      "close": "11:30 PM"
+    },
+    "checked_date": "2026-12-29T15:38:52.080Z",
     "opens_in": 3
   },
   "jō": {
@@ -585,9 +612,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 360,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:38:49.498Z",
+    "open_today": true,
+    "hours": {
+      "open": "12:00 PM",
+      "close": "2:00 PM"
+    },
+    "checked_date": "2026-12-29T15:39:02.288Z",
     "opens_in": 3
   },
   "osakana": {
@@ -604,7 +634,7 @@
       "open": "5:00 PM",
       "close": "10:00 PM"
     },
-    "checked_date": "2026-12-28T15:38:58.651Z",
+    "checked_date": "2026-12-29T15:39:13.216Z",
     "opens_in": 3
   },
   "restaurant yuu": {
@@ -616,9 +646,12 @@
     "sample_times": [],
     "platform": "tock",
     "prepaid_price": 300,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:39:08.306Z"
+    "open_today": true,
+    "hours": {
+      "open": "5:30 PM",
+      "close": "11:30 PM"
+    },
+    "checked_date": "2026-12-29T15:39:24.776Z"
   },
   "il fresco": {
     "tier": "tasting_menu",
@@ -631,10 +664,10 @@
     "prepaid_price": 10,
     "open_today": true,
     "hours": {
-      "open": "5:00 PM",
-      "close": "9:00 PM"
+      "open": "12:00 PM",
+      "close": "2:30 PM"
     },
-    "checked_date": "2026-12-28T15:39:20.659Z"
+    "checked_date": "2026-12-29T15:39:36.390Z"
   },
   "grass roots kitchen": {
     "tier": "open",
@@ -661,7 +694,7 @@
       "open": "9:00 AM",
       "close": "8:00 PM"
     },
-    "checked_date": "2026-12-28T15:39:35.148Z"
+    "checked_date": "2026-12-29T15:39:50.537Z"
   },
   "tomatillo": {
     "tier": "open",
@@ -683,9 +716,12 @@
     ],
     "platform": "tock",
     "prepaid_price": null,
-    "open_today": false,
-    "hours": null,
-    "checked_date": "2026-12-28T15:39:51.036Z"
+    "open_today": true,
+    "hours": {
+      "open": "12:00 PM",
+      "close": "8:00 PM"
+    },
+    "checked_date": "2026-12-29T15:40:06.698Z"
   },
   "cooper's craft and cocktails": {
     "tier": "open",
@@ -712,7 +748,7 @@
       "open": "12:00 PM",
       "close": "2:00 AM"
     },
-    "checked_date": "2026-12-28T15:40:06.964Z"
+    "checked_date": "2026-12-29T15:40:22.818Z"
   },
   "ms. kim's": {
     "tier": "tasting_menu",
@@ -728,7 +764,7 @@
       "open": "6:00 PM",
       "close": "12:00 AM"
     },
-    "checked_date": "2026-12-28T15:40:18.928Z"
+    "checked_date": "2026-12-29T15:40:35.235Z"
   },
   "sea by jungsik": {
     "tier": "unknown",
